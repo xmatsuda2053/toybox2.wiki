@@ -7,9 +7,9 @@
 
 ## 最新バージョン ダウンロード
 
-- **最新バージョン**: `v1.0.0`（公開日: 2026-11-27）
-- **配布ファイル**: [stepnote-v1.0.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.0.0/stepnote-v1.0.0.html)
-- **GitHub Release**: [stepnote@v1.0.0](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote%40v1.0.0)
+- **最新バージョン**: `v1.0.1`（公開日: 2026-11-27）
+- **配布ファイル**: [stepnote-v1.0.1.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.0.1/stepnote-v1.0.1.html)
+- **GitHub Release**: [stepnote@v1.0.1](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote%40v1.0.1)
 
 ## インストール・利用手順
 
@@ -21,9 +21,18 @@
 
 | バージョン | 公開日 | ダウンロード | Release ページ |
 | :--- | :--- | :--- | :--- |
+| `v1.0.1` | 2026-11-27 | [stepnote-v1.0.1.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.0.1/stepnote-v1.0.1.html) | [stepnote@v1.0.1](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote%40v1.0.1) |
 | `v1.0.0` | 2026-11-27 | [stepnote-v1.0.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.0.0/stepnote-v1.0.0.html) | [stepnote@v1.0.0](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote%40v1.0.0) |
 
 ### 各バージョンの変更内容
+
+#### v1.0.1 (2026-11-27)
+
+### 不具合修正
+
+- **旧データ移行・バックアップ復元時の主キー `id` 型不整合を自動修復** ([#584](https://github.com/xmatsuda2053/toybox2/issues/584))
+  - 旧 Step-Note（SnDB）移行データや過去バックアップの再インポート等により IndexedDB 上に文字列型の連番 `id`（`"1"` 等）が残存していた場合、DB スキーママイグレーション（`version(8)`）およびバックアップ復元完了後に数値型 `id` へ自動修復するよう対応しました。
+  - 既存の数値 `id` と文字列 `id` が衝突している場合も、既存数値レコードを保護しつつ安全に退避・整理されます。
 
 #### v1.0.0 (2026-11-27)
 

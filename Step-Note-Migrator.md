@@ -7,9 +7,9 @@
 
 ## 最新バージョン ダウンロード
 
-- **最新バージョン**: `v1.0.0`（公開日: 2026-11-27）
-- **配布ファイル**: [stepnote-migrator-v1.0.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote-migrator%40v1.0.0/stepnote-migrator-v1.0.0.html)
-- **GitHub Release**: [stepnote-migrator@v1.0.0](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote-migrator%40v1.0.0)
+- **最新バージョン**: `v1.0.1`（公開日: 2026-11-27）
+- **配布ファイル**: [stepnote-migrator-v1.0.1.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote-migrator%40v1.0.1/stepnote-migrator-v1.0.1.html)
+- **GitHub Release**: [stepnote-migrator@v1.0.1](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote-migrator%40v1.0.1)
 
 ## インストール・利用手順
 
@@ -21,9 +21,17 @@
 
 | バージョン | 公開日 | ダウンロード | Release ページ |
 | :--- | :--- | :--- | :--- |
+| `v1.0.1` | 2026-11-27 | [stepnote-migrator-v1.0.1.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote-migrator%40v1.0.1/stepnote-migrator-v1.0.1.html) | [stepnote-migrator@v1.0.1](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote-migrator%40v1.0.1) |
 | `v1.0.0` | 2026-11-27 | [stepnote-migrator-v1.0.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote-migrator%40v1.0.0/stepnote-migrator-v1.0.0.html) | [stepnote-migrator@v1.0.0](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote-migrator%40v1.0.0) |
 
 ### 各バージョンの変更内容
+
+#### v1.0.1 (2026-11-27)
+
+### 不具合修正
+
+- **移行データ出力時の主キー `id` を数値型へ正規化** ([#584](https://github.com/xmatsuda2053/toybox2/issues/584))
+  - 旧 Step-Note（SnDB）のバックアップ JSON で文字列型の連番（`"1"`, `"10"` 等）として保持されていた各テーブル（`tasks`, `logs`, `notes`, `labels`, `quickAccess`, `scratches`）の主キー `id` を、新 Step-Note のスキーマ仕様に合わせて数値型へ変換して出力するよう修正しました。
 
 #### v1.0.0 (2026-11-27)
 
