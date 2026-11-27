@@ -1,1 +1,21 @@
-Welcome to the toybox2 wiki!
+# toybox2 アプリケーション ダウンロードポータル
+
+本リポジトリで開発している各アプリケーションの最新版および過去バージョンをダウンロードできます。配布ファイルは GitHub Releases にホストされています。
+
+## アプリ一覧・最新ダウンロード
+
+| アプリ名 | 種別 | 最新バージョン | 公開日 | ダウンロード | 詳細・履歴 |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Step-Note** | 単一 HTML アプリ | 未リリース | - | - | [Step-Note](Step-Note) |
+| **Step-Note Migrator** | 単一 HTML アプリ | 未リリース | - | - | [Step-Note Migrator](Step-Note-Migrator) |
+| **HubAddress** | ブラウザ拡張機能 (ZIP) | 未リリース | - | - | [HubAddress](HubAddress) |
+
+## 各アプリの概要
+
+- **[Step-Note](Step-Note)**: スタンドアロン動作するタスク管理・作業記録アプリ（単一 HTML ファイル）
+- **[Step-Note Migrator](Step-Note-Migrator)**: 旧 Step-Note（SnDB）のバックアップ JSON を新 Step-Note 形式へ変換するデータ移行ツール（単一 HTML ファイル）
+- **[HubAddress](HubAddress)**: 職員情報・組織情報をサイドパネルで素早く検索・参照できる Chrome / Edge 向けブラウザ拡張機能（Manifest V3）
+
+---
+
+_最終自動同期: 2026-11-27 16:36_
