@@ -7,7 +7,9 @@
 
 ## 最新バージョン ダウンロード
 
-現在、公開済みのリリースはありません。
+- **最新バージョン**: `v1.0.0`（公開日: 2026-11-27）
+- **配布ファイル**: [stepnote-v1.0.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.0.0/stepnote-v1.0.0.html)
+- **GitHub Release**: [stepnote@v1.0.0](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote%40v1.0.0)
 
 ## インストール・利用手順
 
@@ -17,7 +19,25 @@
 
 ## リリース履歴
 
-まだリリース履歴はありません。
+| バージョン | 公開日 | ダウンロード | Release ページ |
+| :--- | :--- | :--- | :--- |
+| `v1.0.0` | 2026-11-27 | [stepnote-v1.0.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.0.0/stepnote-v1.0.0.html) | [stepnote@v1.0.0](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote%40v1.0.0) |
+
+### 各バージョンの変更内容
+
+#### v1.0.0 (2026-11-27)
+
+### 初回正式リリース（v1.0.0）
+
+オフライン・単一 HTML で完結するタスク管理・作業記録アプリ **Step-Note** の初回正式リリースです。
+
+### 主な機能
+
+- **5 ペイン構成と一覧表示モードの切替**: Menu / Navigation / Task List / Task / Journal の標準 5 ペインに加え、タスク一覧テーブルでのフィルタ・ソート・セル直接更新に対応した「一覧モード」を搭載
+- **タスク・課題・メモ・作業ログの一元管理**: Summary / Issues / Notes / Property / Logs タブによるタスク管理、関係者管理、年度管理、タグ・ラベル分類、クイックアクセス、および共通メモ（Scratch）機能
+- **リッチな Markdown エディタ**: スプリット表示（編集位置・スクロール同期）、追従ヘッダー、ステータスバッジ、ID ジャンプ（`#<ID>`）、テンプレート挿入に対応
+- **ローカル完結のデータ保全**: IndexedDB による自動保存、JSON バックアップ・復元、自動エクスポート設定、ストレージ使用量・進捗インジケーター
+- **快適な操作性**: ライト／ダーク／システムテーマ切替、全体検索、閲覧履歴さかのぼり、キーボードショートカットヘルプ、フッターへのアプリバージョン表示
 
 ---
 

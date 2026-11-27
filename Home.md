@@ -6,7 +6,7 @@
 
 | アプリ名 | 種別 | 最新バージョン | 公開日 | ダウンロード | 詳細・履歴 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Step-Note** | 単一 HTML アプリ | 未リリース | - | - | [Step-Note](Step-Note) |
+| **Step-Note** | 単一 HTML アプリ | `v1.0.0` | 2026-11-27 | [stepnote-v1.0.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.0.0/stepnote-v1.0.0.html) | [Step-Note](Step-Note) |
 | **Step-Note Migrator** | 単一 HTML アプリ | 未リリース | - | - | [Step-Note Migrator](Step-Note-Migrator) |
 | **HubAddress** | ブラウザ拡張機能 (ZIP) | 未リリース | - | - | [HubAddress](HubAddress) |
 
@@ -18,4 +18,4 @@
 
 ---
 
-_最終自動同期: 2026-11-27 16:36_
+_最終自動同期: 2026-11-27 16:48_
