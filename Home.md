@@ -8,7 +8,7 @@
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Step-Note** | 単一 HTML アプリ | `v1.0.0` | 2026-11-27 | [stepnote-v1.0.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.0.0/stepnote-v1.0.0.html) | [Step-Note](Step-Note) |
 | **Step-Note Migrator** | 単一 HTML アプリ | `v1.0.0` | 2026-11-27 | [stepnote-migrator-v1.0.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote-migrator%40v1.0.0/stepnote-migrator-v1.0.0.html) | [Step-Note Migrator](Step-Note-Migrator) |
-| **HubAddress** | ブラウザ拡張機能 (ZIP) | 未リリース | - | - | [HubAddress](HubAddress) |
+| **HubAddress** | ブラウザ拡張機能 (ZIP) | `v1.0.0` | 2026-11-27 | [hubaddress-extension-v1.0.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.0.0/hubaddress-extension-v1.0.0.zip) | [HubAddress](HubAddress) |
 
 ## 各アプリの概要
 
@@ -18,4 +18,4 @@
 
 ---
 
-_最終自動同期: 2026-11-27 16:57_
+_最終自動同期: 2026-11-27 17:04_
