@@ -6,16 +6,18 @@
 
 | アプリ名 | 種別 | 最新バージョン | 公開日 | ダウンロード | 詳細・履歴 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Step-Note** | 単一 HTML アプリ | `v1.0.1` | 2026-11-27 | [stepnote-v1.0.1.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.0.1/stepnote-v1.0.1.html) | [Step-Note](Step-Note) |
+| **Step-Note** | 単一 HTML アプリ | `v1.1.0` | 2026-11-27 | [stepnote-v1.1.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.1.0/stepnote-v1.1.0.html) | [Step-Note](Step-Note) |
 | **Step-Note Migrator** | 単一 HTML アプリ | `v1.0.1` | 2026-11-27 | [stepnote-migrator-v1.0.1.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote-migrator%40v1.0.1/stepnote-migrator-v1.0.1.html) | [Step-Note Migrator](Step-Note-Migrator) |
-| **HubAddress** | ブラウザ拡張機能 (ZIP) | `v1.0.0` | 2026-11-27 | [hubaddress-extension-v1.0.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.0.0/hubaddress-extension-v1.0.0.zip) | [HubAddress](HubAddress) |
+| **HubAddress** | ブラウザ拡張機能 (ZIP) | `v1.0.1` | 2026-11-27 | [hubaddress-extension-v1.0.1.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.0.1/hubaddress-extension-v1.0.1.zip) | [HubAddress](HubAddress) |
+| **HubOffice** | ブラウザ拡張機能 (ZIP) | 未リリース | - | - | [HubOffice](HubOffice) |
 
 ## 各アプリの概要
 
 - **[Step-Note](Step-Note)**: スタンドアロン動作するタスク管理・作業記録アプリ（単一 HTML ファイル）
 - **[Step-Note Migrator](Step-Note-Migrator)**: 旧 Step-Note（SnDB）のバックアップ JSON を新 Step-Note 形式へ変換するデータ移行ツール（単一 HTML ファイル）
 - **[HubAddress](HubAddress)**: 職員情報・組織情報をサイドパネルで素早く検索・参照できる Chrome / Edge 向けブラウザ拡張機能（Manifest V3）
+- **[HubOffice](HubOffice)**: 西暦・和暦変換や QR コード生成など、事務作業で役立つオフラインツールをサイドパネルで一元利用できる Chrome / Edge 向けブラウザ拡張機能（Manifest V3）
 
 ---
 
-_最終自動同期: 2026-11-27 17:32_
+_最終自動同期: 2026-11-27 23:48_

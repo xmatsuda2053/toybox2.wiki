@@ -7,9 +7,9 @@
 
 ## 最新バージョン ダウンロード
 
-- **最新バージョン**: `v1.0.0`（公開日: 2026-11-27）
-- **配布ファイル**: [hubaddress-extension-v1.0.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.0.0/hubaddress-extension-v1.0.0.zip)
-- **GitHub Release**: [ext-hubaddress@v1.0.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-hubaddress%40v1.0.0)
+- **最新バージョン**: `v1.0.1`（公開日: 2026-11-27）
+- **配布ファイル**: [hubaddress-extension-v1.0.1.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.0.1/hubaddress-extension-v1.0.1.zip)
+- **GitHub Release**: [ext-hubaddress@v1.0.1](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-hubaddress%40v1.0.1)
 
 ## インストール・利用手順
 
@@ -22,9 +22,17 @@
 
 | バージョン | 公開日 | ダウンロード | Release ページ |
 | :--- | :--- | :--- | :--- |
+| `v1.0.1` | 2026-11-27 | [hubaddress-extension-v1.0.1.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.0.1/hubaddress-extension-v1.0.1.zip) | [ext-hubaddress@v1.0.1](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-hubaddress%40v1.0.1) |
 | `v1.0.0` | 2026-11-27 | [hubaddress-extension-v1.0.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.0.0/hubaddress-extension-v1.0.0.zip) | [ext-hubaddress@v1.0.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-hubaddress%40v1.0.0) |
 
 ### 各バージョンの変更内容
+
+#### v1.0.1 (2026-11-27)
+
+### 改善・リファクタリング
+
+- **Chrome Side Panel 共通基盤の `@shared/utils` 集約** ([#594](https://github.com/xmatsuda2053/toybox2/issues/594))
+  - Service Worker の Side Panel 開閉トグル制御、持続ポート接続・ResizeObserver ループ通知ガード、およびテーマ設定永続化ロジックを共有パッケージ `@shared/utils` へ共通化し、保守性を向上しました。
 
 #### v1.0.0 (2026-11-27)
 
