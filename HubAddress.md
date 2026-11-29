@@ -7,9 +7,9 @@
 
 ## 最新バージョン ダウンロード
 
-- **最新バージョン**: `v1.0.1`（公開日: 2026-11-27）
-- **配布ファイル**: [hubaddress-extension-v1.0.1.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.0.1/hubaddress-extension-v1.0.1.zip)
-- **GitHub Release**: [ext-hubaddress@v1.0.1](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-hubaddress%40v1.0.1)
+- **最新バージョン**: `v1.1.0`（公開日: 2026-11-29）
+- **配布ファイル**: [hubaddress-extension-v1.1.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.1.0/hubaddress-extension-v1.1.0.zip)
+- **GitHub Release**: [ext-hubaddress@v1.1.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-hubaddress%40v1.1.0)
 
 ## インストール・利用手順
 
@@ -22,10 +22,19 @@
 
 | バージョン | 公開日 | ダウンロード | Release ページ |
 | :--- | :--- | :--- | :--- |
+| `v1.1.0` | 2026-11-29 | [hubaddress-extension-v1.1.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.1.0/hubaddress-extension-v1.1.0.zip) | [ext-hubaddress@v1.1.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-hubaddress%40v1.1.0) |
 | `v1.0.1` | 2026-11-27 | [hubaddress-extension-v1.0.1.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.0.1/hubaddress-extension-v1.0.1.zip) | [ext-hubaddress@v1.0.1](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-hubaddress%40v1.0.1) |
 | `v1.0.0` | 2026-11-27 | [hubaddress-extension-v1.0.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.0.0/hubaddress-extension-v1.0.0.zip) | [ext-hubaddress@v1.0.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-hubaddress%40v1.0.0) |
 
 ### 各バージョンの変更内容
+
+#### v1.1.0 (2026-11-29)
+
+### 新機能
+
+- **右クリックメニューからのサイドパネル検索連携** ([#601](https://github.com/xmatsuda2053/toybox2/issues/601))
+  - Web ページ上でテキストを選択して右クリックメニューから「HubAddress で検索」を実行すると、サイドパネルが開いて選択文字列で職員・組織を即時検索できるようになりました。
+  - 検索結果が職員 0 件かつ組織にヒットした場合は自動で組織タブへ切り替わり、目的の情報へ素早く到達できます。
 
 #### v1.0.1 (2026-11-27)
 
