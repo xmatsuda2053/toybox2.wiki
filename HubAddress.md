@@ -7,9 +7,9 @@
 
 ## 最新バージョン ダウンロード
 
-- **最新バージョン**: `v1.1.0`（公開日: 2026-11-29）
-- **配布ファイル**: [hubaddress-extension-v1.1.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.1.0/hubaddress-extension-v1.1.0.zip)
-- **GitHub Release**: [ext-hubaddress@v1.1.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-hubaddress%40v1.1.0)
+- **最新バージョン**: `v1.2.0`（公開日: 2026-11-30）
+- **配布ファイル**: [hubaddress-extension-v1.2.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.2.0/hubaddress-extension-v1.2.0.zip)
+- **GitHub Release**: [ext-hubaddress@v1.2.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-hubaddress%40v1.2.0)
 
 ## インストール・利用手順
 
@@ -22,11 +22,27 @@
 
 | バージョン | 公開日 | ダウンロード | Release ページ |
 | :--- | :--- | :--- | :--- |
+| `v1.2.0` | 2026-11-30 | [hubaddress-extension-v1.2.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.2.0/hubaddress-extension-v1.2.0.zip) | [ext-hubaddress@v1.2.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-hubaddress%40v1.2.0) |
 | `v1.1.0` | 2026-11-29 | [hubaddress-extension-v1.1.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.1.0/hubaddress-extension-v1.1.0.zip) | [ext-hubaddress@v1.1.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-hubaddress%40v1.1.0) |
 | `v1.0.1` | 2026-11-27 | [hubaddress-extension-v1.0.1.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.0.1/hubaddress-extension-v1.0.1.zip) | [ext-hubaddress@v1.0.1](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-hubaddress%40v1.0.1) |
 | `v1.0.0` | 2026-11-27 | [hubaddress-extension-v1.0.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.0.0/hubaddress-extension-v1.0.0.zip) | [ext-hubaddress@v1.0.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-hubaddress%40v1.0.0) |
 
 ### 各バージョンの変更内容
+
+#### v1.2.0 (2026-11-30)
+
+### 新機能・UI 改善
+
+- **ヘッダー操作ボタンの刷新とフィルタ一括クリア機能の追加** ([#615](https://github.com/xmatsuda2053/toybox2/issues/615))
+  - 上部ヘッダーの設定ボタンをラベルなしのアイコンボタン（ホバーツールチップ付き）へコンパクト化し、狭幅・広幅いずれのレイアウトでも見やすい右寄せ配置へ改善しました。
+  - 設定ボタンの左隣に、職員・組織双方の検索フィルタを 1 クリックで解除できる一括クリアボタンを追加しました（検索未入力時・設定画面表示中は非活性、ソート順は維持）。
+- **右クリック検索連携の検索欄クリア制御を改善** ([#617](https://github.com/xmatsuda2053/toybox2/issues/617))
+  - 職員氏名などで右クリック検索を実行して職員側のみヒット（組織側 0 件）となった場合に、組織側の検索欄を自動でクリアして全件表示を維持するよう改善しました（部署名など双方にヒットした場合は従来通り両欄にクエリを残します）。
+
+### ビルド・保守改善
+
+- **ビルド出力 CSS ファイル名の明確化** ([#613](https://github.com/xmatsuda2053/toybox2/issues/613))
+  - `dist/assets/` 配下のスタイルシート出力名を `sidepanel.css` から `sidepanel-styles.css` へ変更し、同名 JS ファイル（`sidepanel.js`）との判別性を向上しました。
 
 #### v1.1.0 (2026-11-29)
 

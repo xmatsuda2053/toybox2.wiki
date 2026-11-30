@@ -7,9 +7,9 @@
 
 ## 最新バージョン ダウンロード
 
-- **最新バージョン**: `v1.0.0`（公開日: 2026-11-29）
-- **配布ファイル**: [huboffice-extension-v1.0.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-huboffice%40v1.0.0/huboffice-extension-v1.0.0.zip)
-- **GitHub Release**: [ext-huboffice@v1.0.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-huboffice%40v1.0.0)
+- **最新バージョン**: `v1.0.1`（公開日: 2026-11-30）
+- **配布ファイル**: [huboffice-extension-v1.0.1.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-huboffice%40v1.0.1/huboffice-extension-v1.0.1.zip)
+- **GitHub Release**: [ext-huboffice@v1.0.1](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-huboffice%40v1.0.1)
 
 ## インストール・利用手順
 
@@ -22,10 +22,18 @@
 
 | バージョン | 公開日 | ダウンロード | Release ページ |
 | :--- | :--- | :--- | :--- |
+| `v1.0.1` | 2026-11-30 | [huboffice-extension-v1.0.1.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-huboffice%40v1.0.1/huboffice-extension-v1.0.1.zip) | [ext-huboffice@v1.0.1](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-huboffice%40v1.0.1) |
 | `v1.0.0` | 2026-11-29 | [huboffice-extension-v1.0.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-huboffice%40v1.0.0/huboffice-extension-v1.0.0.zip) | [ext-huboffice@v1.0.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-huboffice%40v1.0.0) |
 | `v0.1.0` | 2026-11-27 | [huboffice-extension-v0.1.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-huboffice%40v0.1.0/huboffice-extension-v0.1.0.zip) | [ext-huboffice@v0.1.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-huboffice%40v0.1.0) |
 
 ### 各バージョンの変更内容
+
+#### v1.0.1 (2026-11-30)
+
+### ビルド・保守改善
+
+- **ビルド出力 CSS ファイル名の明確化** ([#613](https://github.com/xmatsuda2053/toybox2/issues/613))
+  - `dist/assets/` 配下のスタイルシート出力名を `sidepanel.css` から `sidepanel-styles.css` へ変更し、同名 JS ファイル（`sidepanel.js`）との判別性を向上しました。
 
 #### v1.0.0 (2026-11-29)
 
