@@ -7,9 +7,9 @@
 
 ## 最新バージョン ダウンロード
 
-- **最新バージョン**: `v1.1.0`（公開日: 2026-11-27）
-- **配布ファイル**: [stepnote-v1.1.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.1.0/stepnote-v1.1.0.html)
-- **GitHub Release**: [stepnote@v1.1.0](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote%40v1.1.0)
+- **最新バージョン**: `v1.1.1`（公開日: 2026-12-02）
+- **配布ファイル**: [stepnote-v1.1.1.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.1.1/stepnote-v1.1.1.html)
+- **GitHub Release**: [stepnote@v1.1.1](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote%40v1.1.1)
 
 ## インストール・利用手順
 
@@ -21,11 +21,24 @@
 
 | バージョン | 公開日 | ダウンロード | Release ページ |
 | :--- | :--- | :--- | :--- |
+| `v1.1.1` | 2026-12-02 | [stepnote-v1.1.1.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.1.1/stepnote-v1.1.1.html) | [stepnote@v1.1.1](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote%40v1.1.1) |
 | `v1.1.0` | 2026-11-27 | [stepnote-v1.1.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.1.0/stepnote-v1.1.0.html) | [stepnote@v1.1.0](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote%40v1.1.0) |
 | `v1.0.1` | 2026-11-27 | [stepnote-v1.0.1.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.0.1/stepnote-v1.0.1.html) | [stepnote@v1.0.1](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote%40v1.0.1) |
 | `v1.0.0` | 2026-11-27 | [stepnote-v1.0.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.0.0/stepnote-v1.0.0.html) | [stepnote@v1.0.0](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote%40v1.0.0) |
 
 ### 各バージョンの変更内容
+
+#### v1.1.1 (2026-12-02)
+
+### 不具合修正
+
+- **タスクリストのフィルタ変更時に描画内容やスクロール高さが正しく更新されない不具合を修正** ([#620](https://github.com/xmatsuda2053/toybox2/issues/620))
+  - タスクリスト描画を `repeat` ディレクティブへ移行し、フィルタ切替時に行の DOM 再利用による表示ズレやスクロール高さの不整合が起きないよう修正しました。
+
+### パフォーマンス改善
+
+- **一覧モードのセル編集 UI をオンデマンド描画化し描画負荷を軽減** ([#622](https://github.com/xmatsuda2053/toybox2/issues/622))
+  - 一覧テーブルの編集コントロールを編集中のセルのみオンデマンド描画する方式へ改善し、全件表示時の初期描画・操作負荷を軽減しました。
 
 #### v1.1.0 (2026-11-27)
 
