@@ -10,6 +10,7 @@
 | **Step-Note Migrator** | 単一 HTML アプリ | `v1.0.1` | 2026-11-27 | [stepnote-migrator-v1.0.1.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote-migrator%40v1.0.1/stepnote-migrator-v1.0.1.html) | [Step-Note Migrator](Step-Note-Migrator) |
 | **HubAddress** | ブラウザ拡張機能 (ZIP) | `v1.2.0` | 2026-11-30 | [hubaddress-extension-v1.2.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.2.0/hubaddress-extension-v1.2.0.zip) | [HubAddress](HubAddress) |
 | **HubOffice** | ブラウザ拡張機能 (ZIP) | `v1.0.1` | 2026-11-30 | [huboffice-extension-v1.0.1.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-huboffice%40v1.0.1/huboffice-extension-v1.0.1.zip) | [HubOffice](HubOffice) |
+| **Reminder** | ブラウザ拡張機能 (ZIP) | `v0.1.0` | 2026-12-03 | [reminder-extension-v0.1.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-reminder%40v0.1.0/reminder-extension-v0.1.0.zip) | [Reminder](Reminder) |
 
 ## 各アプリの概要
 
@@ -17,7 +18,8 @@
 - **[Step-Note Migrator](Step-Note-Migrator)**: 旧 Step-Note（SnDB）のバックアップ JSON を新 Step-Note 形式へ変換するデータ移行ツール（単一 HTML ファイル）
 - **[HubAddress](HubAddress)**: 職員情報・組織情報をサイドパネルで素早く検索・参照できる Chrome / Edge 向けブラウザ拡張機能（Manifest V3）
 - **[HubOffice](HubOffice)**: 西暦・和暦変換や QR コード生成など、事務作業で役立つオフラインツールをサイドパネルで一元利用できる Chrome / Edge 向けブラウザ拡張機能（Manifest V3）
+- **[Reminder](Reminder)**: Side Panel 完結・OS デスクトップ通知・スヌーズを備えたオフライン対応リマインダー Chrome / Edge 向けブラウザ拡張機能（Manifest V3）
 
 ---
 
-_最終自動同期: 2026-12-02 23:26_
+_最終自動同期: 2026-12-03 23:57_

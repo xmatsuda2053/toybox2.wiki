@@ -1,0 +1,49 @@
+# Reminder
+
+Side Panel 完結・OS デスクトップ通知・スヌーズを備えたオフライン対応リマインダー Chrome / Edge 向けブラウザ拡張機能（Manifest V3）
+
+- **配布形態**: ブラウザ拡張機能 (ZIP)
+- **タグ規約**: `ext-reminder@v<version>`
+
+## 最新バージョン ダウンロード
+
+- **最新バージョン**: `v0.1.0`（公開日: 2026-12-03）
+- **配布ファイル**: [reminder-extension-v0.1.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-reminder%40v0.1.0/reminder-extension-v0.1.0.zip)
+- **GitHub Release**: [ext-reminder@v0.1.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-reminder%40v0.1.0)
+
+## インストール・利用手順
+
+1. 下記のダウンロードリンクから `reminder-extension-v<version>.zip` をダウンロードし、任意のフォルダへ展開します（展開直下に `manifest.json` が配置されます）。
+2. Chrome（`chrome://extensions`）または Edge（`edge://extensions`）を開き、「デベロッパー モード（開発者モード）」を有効にします。
+3. 「パッケージ化されていない拡張機能を読み込む（展開して読み込み）」をクリックし、展開したフォルダを選択します。
+4. 既存バージョンからの更新時は、新しい展開フォルダで上書きしたうえで拡張機能一覧の更新ボタン（再読み込み）を押してください。
+
+## リリース履歴
+
+| バージョン | 公開日 | ダウンロード | Release ページ |
+| :--- | :--- | :--- | :--- |
+| `v0.1.0` | 2026-12-03 | [reminder-extension-v0.1.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-reminder%40v0.1.0/reminder-extension-v0.1.0.zip) | [ext-reminder@v0.1.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-reminder%40v0.1.0) |
+
+### 各バージョンの変更内容
+
+#### v0.1.0 (2026-12-03)
+
+### 初回リリース（v0.1.0）
+
+ブラウザのサイドパネルで完結する、オフライン対応のリマインダー Chrome / Edge 向け拡張機能 **Reminder** の初回リリースです（[#625](https://github.com/xmatsuda2053/toybox2/issues/625)）。
+
+### 主な機能
+
+- **Side Panel 完結のリマインダー管理** ([#624](https://github.com/xmatsuda2053/toybox2/issues/624), [#625](https://github.com/xmatsuda2053/toybox2/issues/625))
+  - 「予定」「通知済」「ゴミ箱」の 3 タブ構成（件数バッジ付き）およびキーワード検索により、リマインダーの一覧確認・編集・ゴミ箱移動・復元・完全削除を行えます。
+  - 時刻選択対応のカレンダーピッカー（`datepicker-input`）に加え、「10分後」「1時間後」「明日 9:00」のプリセットボタンから素早く通知日時を指定できます。
+- **OS デスクトップ通知・スヌーズ・取りこぼし復旧** ([#625](https://github.com/xmatsuda2053/toybox2/issues/625))
+  - Service Worker（`chrome.alarms` / `chrome.notifications`）により指定時刻にデスクトップ通知を表示し、通知上またはパネル上からワンクリックでスヌーズできます。
+  - ブラウザ起動時にも期限到来済みの通知漏れをチェックして復旧します。
+- **右クリック登録・ショートカット・カスタマイズ** ([#625](https://github.com/xmatsuda2053/toybox2/issues/625))
+  - Web ページ上の選択テキストを右クリックメニュー（「「...」をリマインダー登録」）から即座に新規登録画面へ取り込めます。
+  - ショートカットキー（`Alt+Shift+R`）による Side Panel 開閉トグル、スヌーズ時間・自動論理削除／完全削除日数の設定、およびライト／ダーク／システムテーマ切替に対応しています。
+
+---
+
+[← Home（全アプリ一覧）へ戻る](Home)
