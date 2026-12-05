@@ -7,9 +7,9 @@
 
 ## 最新バージョン ダウンロード
 
-- **最新バージョン**: `v1.2.0`（公開日: 2026-11-30）
-- **配布ファイル**: [hubaddress-extension-v1.2.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.2.0/hubaddress-extension-v1.2.0.zip)
-- **GitHub Release**: [ext-hubaddress@v1.2.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-hubaddress%40v1.2.0)
+- **最新バージョン**: `v1.3.0`（公開日: 2026-12-05）
+- **配布ファイル**: [hubaddress-extension-v1.3.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.3.0/hubaddress-extension-v1.3.0.zip)
+- **GitHub Release**: [ext-hubaddress@v1.3.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-hubaddress%40v1.3.0)
 
 ## インストール・利用手順
 
@@ -22,12 +22,26 @@
 
 | バージョン | 公開日 | ダウンロード | Release ページ |
 | :--- | :--- | :--- | :--- |
+| `v1.3.0` | 2026-12-05 | [hubaddress-extension-v1.3.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.3.0/hubaddress-extension-v1.3.0.zip) | [ext-hubaddress@v1.3.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-hubaddress%40v1.3.0) |
 | `v1.2.0` | 2026-11-30 | [hubaddress-extension-v1.2.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.2.0/hubaddress-extension-v1.2.0.zip) | [ext-hubaddress@v1.2.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-hubaddress%40v1.2.0) |
 | `v1.1.0` | 2026-11-29 | [hubaddress-extension-v1.1.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.1.0/hubaddress-extension-v1.1.0.zip) | [ext-hubaddress@v1.1.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-hubaddress%40v1.1.0) |
 | `v1.0.1` | 2026-11-27 | [hubaddress-extension-v1.0.1.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.0.1/hubaddress-extension-v1.0.1.zip) | [ext-hubaddress@v1.0.1](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-hubaddress%40v1.0.1) |
 | `v1.0.0` | 2026-11-27 | [hubaddress-extension-v1.0.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.0.0/hubaddress-extension-v1.0.0.zip) | [ext-hubaddress@v1.0.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-hubaddress%40v1.0.0) |
 
 ### 各バージョンの変更内容
+
+#### v1.3.0 (2026-12-05)
+
+### 新機能・UI 改善
+
+- **カード上で表示している全項目のクリックコピーに対応** ([#634](https://github.com/xmatsuda2053/toybox2/issues/634))
+  - 職員カードおよび組織カード上のフリガナ・役職・所属・場所・備考など、これまで未対応だった表示項目についても個別にクリックコピーできるよう対応しました。
+  - 職員カードの所属行では既存の組織検索リンク操作を妨げないよう隣接コピーボタンを設け、組織カードの備考行にもアイコンを揃えて視認性を統一しました。
+
+### 改善・リファクタリング
+
+- **Chrome 拡張共通基盤への集約とモジュール分割・テスト拡充** ([#642](https://github.com/xmatsuda2053/toybox2/issues/642), [#644](https://github.com/xmatsuda2053/toybox2/issues/644), [#646](https://github.com/xmatsuda2053/toybox2/issues/646), [#648](https://github.com/xmatsuda2053/toybox2/issues/648))
+  - Chrome 拡張 3 アプリ共通のバックグラウンド・ストレージ・設定 UI（`<extension-settings-view>`）を共有パッケージへ統合し、カード描画テンプレート分離および単体テストを拡充しました。
 
 #### v1.2.0 (2026-11-30)
 

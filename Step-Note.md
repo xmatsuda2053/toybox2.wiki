@@ -7,9 +7,9 @@
 
 ## 最新バージョン ダウンロード
 
-- **最新バージョン**: `v1.1.1`（公開日: 2026-12-02）
-- **配布ファイル**: [stepnote-v1.1.1.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.1.1/stepnote-v1.1.1.html)
-- **GitHub Release**: [stepnote@v1.1.1](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote%40v1.1.1)
+- **最新バージョン**: `v1.2.0`（公開日: 2026-12-05）
+- **配布ファイル**: [stepnote-v1.2.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.2.0/stepnote-v1.2.0.html)
+- **GitHub Release**: [stepnote@v1.2.0](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote%40v1.2.0)
 
 ## インストール・利用手順
 
@@ -21,12 +21,31 @@
 
 | バージョン | 公開日 | ダウンロード | Release ページ |
 | :--- | :--- | :--- | :--- |
+| `v1.2.0` | 2026-12-05 | [stepnote-v1.2.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.2.0/stepnote-v1.2.0.html) | [stepnote@v1.2.0](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote%40v1.2.0) |
 | `v1.1.1` | 2026-12-02 | [stepnote-v1.1.1.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.1.1/stepnote-v1.1.1.html) | [stepnote@v1.1.1](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote%40v1.1.1) |
 | `v1.1.0` | 2026-11-27 | [stepnote-v1.1.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.1.0/stepnote-v1.1.0.html) | [stepnote@v1.1.0](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote%40v1.1.0) |
 | `v1.0.1` | 2026-11-27 | [stepnote-v1.0.1.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.0.1/stepnote-v1.0.1.html) | [stepnote@v1.0.1](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote%40v1.0.1) |
 | `v1.0.0` | 2026-11-27 | [stepnote-v1.0.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.0.0/stepnote-v1.0.0.html) | [stepnote@v1.0.0](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote%40v1.0.0) |
 
 ### 各バージョンの変更内容
+
+#### v1.2.0 (2026-12-05)
+
+### 機能追加・操作性改善
+
+- **タスクリスト検索・全体検索に「-#タグ名」タグマイナス条件を追加** ([#636](https://github.com/xmatsuda2053/toybox2/issues/636))
+  - タスクリスト検索・一覧検索・全体検索において、`-#タグ名` 指定によるタグ除外フィルタリング（大文字・小文字を区別しない部分一致）に対応しました。
+  - 全体検索で除外条件のみを指定した場合は全年度の大量タスクが対象になり得るため、検索実行前に警告と実行承認ボタンを表示するよう保護しています。
+  - 各検索欄のプレースホルダー、全体検索の初期ガイダンス、ヘルプドロワーへ `#タグ名` および `-#タグ名` の記法案内を追記しました。
+- **集中モード時に Task ペインヘッダーへタスク名を表示** ([#638](https://github.com/xmatsuda2053/toybox2/issues/638))
+  - 集中モード有効時、Task ペインヘッダー左上の表示を「TASK #<ID>」から「<タスク名> #<ID>」へ切り替え、Summary 以外のタブを開いている状態でも作業中タスクを判別できるよう改善しました。
+  - 長いタスク名でもタグ管理バーや他ボタンを押し出さない 1 行省略表示と、ホバー時に全文を確認できるツールチップ（`trigger="hover"`）を付与しました。
+
+### 改善・リファクタリング
+
+- **UI コンポーネント・コントローラー・リポジトリ・SCSS の分割と共通化** ([#642](https://github.com/xmatsuda2053/toybox2/issues/642), [#646](https://github.com/xmatsuda2053/toybox2/issues/646), [#650](https://github.com/xmatsuda2053/toybox2/issues/650), [#652](https://github.com/xmatsuda2053/toybox2/issues/652))
+  - 一覧テーブルテンプレート、タグバー、クイックアクセス、設定画面の描画テンプレートを責務単位で分割し、単体テストを拡充しました。
+  - リポジトリの共通検索・検証基盤、Markdown サブアイテムコントローラー処理、および共通 SCSS Mixin の集約により保守性と一貫性を向上しました。
 
 #### v1.1.1 (2026-12-02)
 
