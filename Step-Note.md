@@ -7,9 +7,9 @@
 
 ## 最新バージョン ダウンロード
 
-- **最新バージョン**: `v1.3.0`（公開日: 2026-12-05）
-- **配布ファイル**: [stepnote-v1.3.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.3.0/stepnote-v1.3.0.html)
-- **GitHub Release**: [stepnote@v1.3.0](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote%40v1.3.0)
+- **最新バージョン**: `v1.3.1`（公開日: 2026-12-06）
+- **配布ファイル**: [stepnote-v1.3.1.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.3.1/stepnote-v1.3.1.html)
+- **GitHub Release**: [stepnote@v1.3.1](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote%40v1.3.1)
 
 ## インストール・利用手順
 
@@ -21,6 +21,7 @@
 
 | バージョン | 公開日 | ダウンロード | Release ページ |
 | :--- | :--- | :--- | :--- |
+| `v1.3.1` | 2026-12-06 | [stepnote-v1.3.1.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.3.1/stepnote-v1.3.1.html) | [stepnote@v1.3.1](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote%40v1.3.1) |
 | `v1.3.0` | 2026-12-05 | [stepnote-v1.3.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.3.0/stepnote-v1.3.0.html) | [stepnote@v1.3.0](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote%40v1.3.0) |
 | `v1.2.0` | 2026-12-05 | [stepnote-v1.2.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.2.0/stepnote-v1.2.0.html) | [stepnote@v1.2.0](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote%40v1.2.0) |
 | `v1.1.1` | 2026-12-02 | [stepnote-v1.1.1.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.1.1/stepnote-v1.1.1.html) | [stepnote@v1.1.1](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote%40v1.1.1) |
@@ -29,6 +30,15 @@
 | `v1.0.0` | 2026-11-27 | [stepnote-v1.0.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.0.0/stepnote-v1.0.0.html) | [stepnote@v1.0.0](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote%40v1.0.0) |
 
 ### 各バージョンの変更内容
+
+#### v1.3.1 (2026-12-06)
+
+### スタイル・UI 改善
+
+- **メイン画面・ダイアログのフォーム背景色および Property 読み取り専用欄の視認性を改善** ([#679](https://github.com/xmatsuda2053/toybox2/issues/679))
+  - メイン画面の入力コントロールがアプリ背景色と同化しないよう、ライト・ダーク両テーマのフォーム背景色および枠線トークンを調整しました。
+  - ダークモードのダイアログ用入力背景色および枠線をメイン画面の配色トーンと統一しました。
+  - Property タブの読み取り専用入力欄について、背景色・枠線・文字色を編集可能な入力欄と視覚的に区別できるよう調整しました。
 
 #### v1.3.0 (2026-12-05)
 

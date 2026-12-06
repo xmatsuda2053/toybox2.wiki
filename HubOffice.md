@@ -7,9 +7,9 @@
 
 ## 最新バージョン ダウンロード
 
-- **最新バージョン**: `v1.0.2`（公開日: 2026-12-05）
-- **配布ファイル**: [huboffice-extension-v1.0.2.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-huboffice%40v1.0.2/huboffice-extension-v1.0.2.zip)
-- **GitHub Release**: [ext-huboffice@v1.0.2](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-huboffice%40v1.0.2)
+- **最新バージョン**: `v1.0.3`（公開日: 2026-12-06）
+- **配布ファイル**: [huboffice-extension-v1.0.3.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-huboffice%40v1.0.3/huboffice-extension-v1.0.3.zip)
+- **GitHub Release**: [ext-huboffice@v1.0.3](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-huboffice%40v1.0.3)
 
 ## インストール・利用手順
 
@@ -22,12 +22,21 @@
 
 | バージョン | 公開日 | ダウンロード | Release ページ |
 | :--- | :--- | :--- | :--- |
+| `v1.0.3` | 2026-12-06 | [huboffice-extension-v1.0.3.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-huboffice%40v1.0.3/huboffice-extension-v1.0.3.zip) | [ext-huboffice@v1.0.3](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-huboffice%40v1.0.3) |
 | `v1.0.2` | 2026-12-05 | [huboffice-extension-v1.0.2.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-huboffice%40v1.0.2/huboffice-extension-v1.0.2.zip) | [ext-huboffice@v1.0.2](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-huboffice%40v1.0.2) |
 | `v1.0.1` | 2026-11-30 | [huboffice-extension-v1.0.1.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-huboffice%40v1.0.1/huboffice-extension-v1.0.1.zip) | [ext-huboffice@v1.0.1](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-huboffice%40v1.0.1) |
 | `v1.0.0` | 2026-11-29 | [huboffice-extension-v1.0.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-huboffice%40v1.0.0/huboffice-extension-v1.0.0.zip) | [ext-huboffice@v1.0.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-huboffice%40v1.0.0) |
 | `v0.1.0` | 2026-11-27 | [huboffice-extension-v0.1.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-huboffice%40v0.1.0/huboffice-extension-v0.1.0.zip) | [ext-huboffice@v0.1.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-huboffice%40v0.1.0) |
 
 ### 各バージョンの変更内容
+
+#### v1.0.3 (2026-12-06)
+
+### スタイル・UI 改善
+
+- **UI カラーおよび拡張機能アイコンを視認性の高い暖色系へ変更** ([#662](https://github.com/xmatsuda2053/toybox2/issues/662))
+  - 他拡張機能（Reminder）との視覚的な識別性を高めるため、ブランドカラーと拡張機能アイコンをオレンジ・イエローの暖色系へ刷新しました。
+  - ライト・ダーク両モードで文字や背景との十分なコントラスト比を確保できるよう、モード別のブランドトークン明度を調整しました。
 
 #### v1.0.2 (2026-12-05)
 
