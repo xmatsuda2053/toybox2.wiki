@@ -7,9 +7,9 @@
 
 ## 最新バージョン ダウンロード
 
-- **最新バージョン**: `v1.0.3`（公開日: 2026-12-06）
-- **配布ファイル**: [huboffice-extension-v1.0.3.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-huboffice%40v1.0.3/huboffice-extension-v1.0.3.zip)
-- **GitHub Release**: [ext-huboffice@v1.0.3](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-huboffice%40v1.0.3)
+- **最新バージョン**: `v1.1.0`（公開日: 2026-12-06）
+- **配布ファイル**: [huboffice-extension-v1.1.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-huboffice%40v1.1.0/huboffice-extension-v1.1.0.zip)
+- **GitHub Release**: [ext-huboffice@v1.1.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-huboffice%40v1.1.0)
 
 ## インストール・利用手順
 
@@ -22,6 +22,7 @@
 
 | バージョン | 公開日 | ダウンロード | Release ページ |
 | :--- | :--- | :--- | :--- |
+| `v1.1.0` | 2026-12-06 | [huboffice-extension-v1.1.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-huboffice%40v1.1.0/huboffice-extension-v1.1.0.zip) | [ext-huboffice@v1.1.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-huboffice%40v1.1.0) |
 | `v1.0.3` | 2026-12-06 | [huboffice-extension-v1.0.3.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-huboffice%40v1.0.3/huboffice-extension-v1.0.3.zip) | [ext-huboffice@v1.0.3](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-huboffice%40v1.0.3) |
 | `v1.0.2` | 2026-12-05 | [huboffice-extension-v1.0.2.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-huboffice%40v1.0.2/huboffice-extension-v1.0.2.zip) | [ext-huboffice@v1.0.2](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-huboffice%40v1.0.2) |
 | `v1.0.1` | 2026-11-30 | [huboffice-extension-v1.0.1.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-huboffice%40v1.0.1/huboffice-extension-v1.0.1.zip) | [ext-huboffice@v1.0.1](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-huboffice%40v1.0.1) |
@@ -29,6 +30,15 @@
 | `v0.1.0` | 2026-11-27 | [huboffice-extension-v0.1.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-huboffice%40v0.1.0/huboffice-extension-v0.1.0.zip) | [ext-huboffice@v0.1.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-huboffice%40v0.1.0) |
 
 ### 各バージョンの変更内容
+
+#### v1.1.0 (2026-12-06)
+
+### 新機能
+
+- **特化型テキスト編集ツールの追加（Excel方眼紙TSV → シンプルTSV 変換）** ([#682](https://github.com/xmatsuda2053/toybox2/issues/682))
+  - 特定のテキスト編集・整形に特化した「テキスト編集」ツールを新たに追加しました。
+  - 第 1 弾機能として、Excel 方眼紙からコピーした TSV データに対し、連続する Tab の単一 Tab 集約・行頭および行末 Tab の削除・空白行（空行および Tab/空白スペースのみの行）の一括削除を行う変換処理を実装しました。
+  - 入力欄・処理選択・出力欄の 2 枠構成で、変換結果の行数確認やワンクリックコピーに対応しています。
 
 #### v1.0.3 (2026-12-06)
 
