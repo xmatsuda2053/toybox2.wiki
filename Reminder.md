@@ -7,9 +7,9 @@ Side Panel 完結・OS デスクトップ通知・スヌーズを備えたオフ
 
 ## 最新バージョン ダウンロード
 
-- **最新バージョン**: `v0.2.0`（公開日: 2026-12-05）
-- **配布ファイル**: [reminder-extension-v0.2.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-reminder%40v0.2.0/reminder-extension-v0.2.0.zip)
-- **GitHub Release**: [ext-reminder@v0.2.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-reminder%40v0.2.0)
+- **最新バージョン**: `v0.2.1`（公開日: 2026-12-08）
+- **配布ファイル**: [reminder-extension-v0.2.1.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-reminder%40v0.2.1/reminder-extension-v0.2.1.zip)
+- **GitHub Release**: [ext-reminder@v0.2.1](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-reminder%40v0.2.1)
 
 ## インストール・利用手順
 
@@ -22,10 +22,20 @@ Side Panel 完結・OS デスクトップ通知・スヌーズを備えたオフ
 
 | バージョン | 公開日 | ダウンロード | Release ページ |
 | :--- | :--- | :--- | :--- |
+| `v0.2.1` | 2026-12-08 | [reminder-extension-v0.2.1.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-reminder%40v0.2.1/reminder-extension-v0.2.1.zip) | [ext-reminder@v0.2.1](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-reminder%40v0.2.1) |
 | `v0.2.0` | 2026-12-05 | [reminder-extension-v0.2.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-reminder%40v0.2.0/reminder-extension-v0.2.0.zip) | [ext-reminder@v0.2.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-reminder%40v0.2.0) |
 | `v0.1.0` | 2026-12-03 | [reminder-extension-v0.1.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-reminder%40v0.1.0/reminder-extension-v0.1.0.zip) | [ext-reminder@v0.1.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-reminder%40v0.1.0) |
 
 ### 各バージョンの変更内容
+
+#### v0.2.1 (2026-12-08)
+
+### パフォーマンス改善
+
+- **サイドパネル初期表示の高速化** ([#691](https://github.com/xmatsuda2053/toybox2/issues/691))
+  - 初期描画に不要な設定画面・ダイアログ系コンポーネントの動的インポート（遅延ロード）化、描画前の同期テーマ適用、および重複設定読み込みの解消により、起動直後の待機時間とチラつきを抑えました。
+- **`@shared/components` のサブパス切り出しおよび不要インポートの排除** ([#689](https://github.com/xmatsuda2053/toybox2/issues/689))
+  - サブパスインポートへの切り替えと未使用 Web Components 登録の削除により、初期バンドルを軽量化しました。
 
 #### v0.2.0 (2026-12-05)
 

@@ -7,9 +7,9 @@
 
 ## 最新バージョン ダウンロード
 
-- **最新バージョン**: `v1.3.0`（公開日: 2026-12-05）
-- **配布ファイル**: [hubaddress-extension-v1.3.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.3.0/hubaddress-extension-v1.3.0.zip)
-- **GitHub Release**: [ext-hubaddress@v1.3.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-hubaddress%40v1.3.0)
+- **最新バージョン**: `v1.3.1`（公開日: 2026-12-08）
+- **配布ファイル**: [hubaddress-extension-v1.3.1.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.3.1/hubaddress-extension-v1.3.1.zip)
+- **GitHub Release**: [ext-hubaddress@v1.3.1](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-hubaddress%40v1.3.1)
 
 ## インストール・利用手順
 
@@ -22,6 +22,7 @@
 
 | バージョン | 公開日 | ダウンロード | Release ページ |
 | :--- | :--- | :--- | :--- |
+| `v1.3.1` | 2026-12-08 | [hubaddress-extension-v1.3.1.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.3.1/hubaddress-extension-v1.3.1.zip) | [ext-hubaddress@v1.3.1](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-hubaddress%40v1.3.1) |
 | `v1.3.0` | 2026-12-05 | [hubaddress-extension-v1.3.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.3.0/hubaddress-extension-v1.3.0.zip) | [ext-hubaddress@v1.3.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-hubaddress%40v1.3.0) |
 | `v1.2.0` | 2026-11-30 | [hubaddress-extension-v1.2.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.2.0/hubaddress-extension-v1.2.0.zip) | [ext-hubaddress@v1.2.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-hubaddress%40v1.2.0) |
 | `v1.1.0` | 2026-11-29 | [hubaddress-extension-v1.1.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.1.0/hubaddress-extension-v1.1.0.zip) | [ext-hubaddress@v1.1.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-hubaddress%40v1.1.0) |
@@ -29,6 +30,15 @@
 | `v1.0.0` | 2026-11-27 | [hubaddress-extension-v1.0.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.0.0/hubaddress-extension-v1.0.0.zip) | [ext-hubaddress@v1.0.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-hubaddress%40v1.0.0) |
 
 ### 各バージョンの変更内容
+
+#### v1.3.1 (2026-12-08)
+
+### パフォーマンス改善
+
+- **サイドパネル初期表示の高速化** ([#691](https://github.com/xmatsuda2053/toybox2/issues/691))
+  - 初期描画に不要な設定画面・ダイアログ系コンポーネントの動的インポート（遅延ロード）化、描画前の同期テーマ適用、および重複設定読み込みの解消により、起動直後の待機時間とチラつきを抑えました。
+- **`@shared/components` のサブパス切り出しおよび不要インポートの排除** ([#689](https://github.com/xmatsuda2053/toybox2/issues/689))
+  - サブパスインポートへの切り替えと未使用 Web Components 登録の削除により、初期バンドルを軽量化しました。
 
 #### v1.3.0 (2026-12-05)
 

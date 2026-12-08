@@ -7,9 +7,9 @@
 
 ## 最新バージョン ダウンロード
 
-- **最新バージョン**: `v0.1.0`（公開日: 2026-12-06）
-- **配布ファイル**: [fillcraft-v0.1.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/fillcraft%40v0.1.0/fillcraft-v0.1.0.html)
-- **GitHub Release**: [fillcraft@v0.1.0](https://github.com/xmatsuda2053/toybox2/releases/tag/fillcraft%40v0.1.0)
+- **最新バージョン**: `v0.2.0`（公開日: 2026-12-08）
+- **配布ファイル**: [fillcraft-v0.2.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/fillcraft%40v0.2.0/fillcraft-v0.2.0.html)
+- **GitHub Release**: [fillcraft@v0.2.0](https://github.com/xmatsuda2053/toybox2/releases/tag/fillcraft%40v0.2.0)
 
 ## インストール・利用手順
 
@@ -21,9 +21,24 @@
 
 | バージョン | 公開日 | ダウンロード | Release ページ |
 | :--- | :--- | :--- | :--- |
+| `v0.2.0` | 2026-12-08 | [fillcraft-v0.2.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/fillcraft%40v0.2.0/fillcraft-v0.2.0.html) | [fillcraft@v0.2.0](https://github.com/xmatsuda2053/toybox2/releases/tag/fillcraft%40v0.2.0) |
 | `v0.1.0` | 2026-12-06 | [fillcraft-v0.1.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/fillcraft%40v0.1.0/fillcraft-v0.1.0.html) | [fillcraft@v0.1.0](https://github.com/xmatsuda2053/toybox2/releases/tag/fillcraft%40v0.1.0) |
 
 ### 各バージョンの変更内容
+
+#### v0.2.0 (2026-12-08)
+
+### 機能改善・UI 改善
+
+- **テンプレート・タグ・リストセット一覧のソート順を名前昇順ベースへ変更** ([#685](https://github.com/xmatsuda2053/toybox2/issues/685))
+  - 日本語ロケール＋数値自然順ベースの昇順ソートを導入し、タグ・リストセット・テンプレート一覧（未分類先頭→第 1 タグ名昇順→テンプレート名昇順）の並び順を第 2 ペイン・全体検索・1 本単位エクスポート選択・設定画面で統一しました。
+- **定型文出力画面および本文入力欄を等幅フォントに変更** ([#687](https://github.com/xmatsuda2053/toybox2/issues/687))
+  - 日本語環境向けの等幅フォントトークン（`--wa-font-family-code`）を追加し、第 4 ペインの定型文出力プレビューと本文入力欄へ適用して桁揃えの視認性と編集性を向上しました。
+
+### パフォーマンス改善
+
+- **`@shared/components` のサブパス切り出しおよび不要インポートの排除** ([#689](https://github.com/xmatsuda2053/toybox2/issues/689))
+  - サブパスインポートへの切り替えと未使用 Web Components 登録の削除により、初期バンドルサイズとパース負荷を削減しました。
 
 #### v0.1.0 (2026-12-06)
 

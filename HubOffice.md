@@ -7,9 +7,9 @@
 
 ## 最新バージョン ダウンロード
 
-- **最新バージョン**: `v1.1.0`（公開日: 2026-12-06）
-- **配布ファイル**: [huboffice-extension-v1.1.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-huboffice%40v1.1.0/huboffice-extension-v1.1.0.zip)
-- **GitHub Release**: [ext-huboffice@v1.1.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-huboffice%40v1.1.0)
+- **最新バージョン**: `v1.2.0`（公開日: 2026-12-08）
+- **配布ファイル**: [huboffice-extension-v1.2.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-huboffice%40v1.2.0/huboffice-extension-v1.2.0.zip)
+- **GitHub Release**: [ext-huboffice@v1.2.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-huboffice%40v1.2.0)
 
 ## インストール・利用手順
 
@@ -22,6 +22,7 @@
 
 | バージョン | 公開日 | ダウンロード | Release ページ |
 | :--- | :--- | :--- | :--- |
+| `v1.2.0` | 2026-12-08 | [huboffice-extension-v1.2.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-huboffice%40v1.2.0/huboffice-extension-v1.2.0.zip) | [ext-huboffice@v1.2.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-huboffice%40v1.2.0) |
 | `v1.1.0` | 2026-12-06 | [huboffice-extension-v1.1.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-huboffice%40v1.1.0/huboffice-extension-v1.1.0.zip) | [ext-huboffice@v1.1.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-huboffice%40v1.1.0) |
 | `v1.0.3` | 2026-12-06 | [huboffice-extension-v1.0.3.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-huboffice%40v1.0.3/huboffice-extension-v1.0.3.zip) | [ext-huboffice@v1.0.3](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-huboffice%40v1.0.3) |
 | `v1.0.2` | 2026-12-05 | [huboffice-extension-v1.0.2.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-huboffice%40v1.0.2/huboffice-extension-v1.0.2.zip) | [ext-huboffice@v1.0.2](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-huboffice%40v1.0.2) |
@@ -30,6 +31,21 @@
 | `v0.1.0` | 2026-11-27 | [huboffice-extension-v0.1.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-huboffice%40v0.1.0/huboffice-extension-v0.1.0.zip) | [ext-huboffice@v0.1.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-huboffice%40v0.1.0) |
 
 ### 各バージョンの変更内容
+
+#### v1.2.0 (2026-12-08)
+
+### 新機能
+
+- **QRコード読取ツールの追加および UI 整理・ログのテーブル表示化** ([#696](https://github.com/xmatsuda2053/toybox2/issues/696))
+  - 画像ファイルやクリップボード・ドラッグ＆ドロップから QR コードを読み取れるツールを追加しました。
+  - ドロップゾーンクリックによる画像選択、テーブルヘッダーでの全選択チェックボックス、アイコン化した選択コピーボタン、および 1 行省略表示のテーブル形式読み取りログを実装し、操作性と視認性を向上しました。
+
+### パフォーマンス改善
+
+- **サイドパネル初期表示の高速化** ([#691](https://github.com/xmatsuda2053/toybox2/issues/691))
+  - 初期描画に不要なツール・設定系コンポーネントの動的インポート（遅延ロード）化、描画前の同期テーマ適用、および重複設定読み込みの解消により、起動直後の待機時間とチラつきを抑えました。
+- **`@shared/components` のサブパス切り出しおよび不要インポートの排除** ([#689](https://github.com/xmatsuda2053/toybox2/issues/689))
+  - サブパスインポートへの切り替えと未使用 Web Components 登録の削除により、初期バンドルを軽量化しました。
 
 #### v1.1.0 (2026-12-06)
 

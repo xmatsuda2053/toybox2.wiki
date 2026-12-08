@@ -7,9 +7,9 @@
 
 ## 最新バージョン ダウンロード
 
-- **最新バージョン**: `v1.3.1`（公開日: 2026-12-06）
-- **配布ファイル**: [stepnote-v1.3.1.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.3.1/stepnote-v1.3.1.html)
-- **GitHub Release**: [stepnote@v1.3.1](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote%40v1.3.1)
+- **最新バージョン**: `v1.3.2`（公開日: 2026-12-08）
+- **配布ファイル**: [stepnote-v1.3.2.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.3.2/stepnote-v1.3.2.html)
+- **GitHub Release**: [stepnote@v1.3.2](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote%40v1.3.2)
 
 ## インストール・利用手順
 
@@ -21,6 +21,7 @@
 
 | バージョン | 公開日 | ダウンロード | Release ページ |
 | :--- | :--- | :--- | :--- |
+| `v1.3.2` | 2026-12-08 | [stepnote-v1.3.2.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.3.2/stepnote-v1.3.2.html) | [stepnote@v1.3.2](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote%40v1.3.2) |
 | `v1.3.1` | 2026-12-06 | [stepnote-v1.3.1.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.3.1/stepnote-v1.3.1.html) | [stepnote@v1.3.1](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote%40v1.3.1) |
 | `v1.3.0` | 2026-12-05 | [stepnote-v1.3.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.3.0/stepnote-v1.3.0.html) | [stepnote@v1.3.0](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote%40v1.3.0) |
 | `v1.2.0` | 2026-12-05 | [stepnote-v1.2.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.2.0/stepnote-v1.2.0.html) | [stepnote@v1.2.0](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote%40v1.2.0) |
@@ -30,6 +31,13 @@
 | `v1.0.0` | 2026-11-27 | [stepnote-v1.0.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.0.0/stepnote-v1.0.0.html) | [stepnote@v1.0.0](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote%40v1.0.0) |
 
 ### 各バージョンの変更内容
+
+#### v1.3.2 (2026-12-08)
+
+### パフォーマンス改善
+
+- **`@shared/components` のサブパス切り出しおよび不要副作用インポートの排除** ([#689](https://github.com/xmatsuda2053/toybox2/issues/689))
+  - `@shared/components` からのバレルインポートをサブパスインポート（`@shared/components/search-input` / `@shared/components/datepicker-input` / `@shared/components/markdown` 等）へ整理し、不要な副作用インポートを排除しました。
 
 #### v1.3.1 (2026-12-06)
 
