@@ -7,9 +7,9 @@
 
 ## 最新バージョン ダウンロード
 
-- **最新バージョン**: `v0.2.0`（公開日: 2026-12-08）
-- **配布ファイル**: [fillcraft-v0.2.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/fillcraft%40v0.2.0/fillcraft-v0.2.0.html)
-- **GitHub Release**: [fillcraft@v0.2.0](https://github.com/xmatsuda2053/toybox2/releases/tag/fillcraft%40v0.2.0)
+- **最新バージョン**: `v0.3.0`（公開日: 2026-12-09）
+- **配布ファイル**: [fillcraft-v0.3.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/fillcraft%40v0.3.0/fillcraft-v0.3.0.html)
+- **GitHub Release**: [fillcraft@v0.3.0](https://github.com/xmatsuda2053/toybox2/releases/tag/fillcraft%40v0.3.0)
 
 ## インストール・利用手順
 
@@ -21,10 +21,23 @@
 
 | バージョン | 公開日 | ダウンロード | Release ページ |
 | :--- | :--- | :--- | :--- |
+| `v0.3.0` | 2026-12-09 | [fillcraft-v0.3.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/fillcraft%40v0.3.0/fillcraft-v0.3.0.html) | [fillcraft@v0.3.0](https://github.com/xmatsuda2053/toybox2/releases/tag/fillcraft%40v0.3.0) |
 | `v0.2.0` | 2026-12-08 | [fillcraft-v0.2.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/fillcraft%40v0.2.0/fillcraft-v0.2.0.html) | [fillcraft@v0.2.0](https://github.com/xmatsuda2053/toybox2/releases/tag/fillcraft%40v0.2.0) |
 | `v0.1.0` | 2026-12-06 | [fillcraft-v0.1.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/fillcraft%40v0.1.0/fillcraft-v0.1.0.html) | [fillcraft@v0.1.0](https://github.com/xmatsuda2053/toybox2/releases/tag/fillcraft%40v0.1.0) |
 
 ### 各バージョンの変更内容
+
+#### v0.3.0 (2026-12-09)
+
+### 新機能・機能改善
+
+- **日付・日時パラメータの出力形式選択と現在日時リセット機能を追加** ([#705](https://github.com/xmatsuda2053/toybox2/issues/705))
+  - 西暦（ハイフン／スラッシュ／曜日付き／年月日連続等）に加え、和暦表記やタイムスタンプ用途のミリ秒連結表記を選択できるようになりました。
+  - パラメータ入力欄の横から現在日付／現在日時を再取得できる個別リセットボタンを追加しました。
+- **文字列パラメータに文字種変換と整形オプションを追加** ([#707](https://github.com/xmatsuda2053/toybox2/issues/707))
+  - 全角／半角変換、数値の 3 桁カンマ区切り、先頭空白埋め、固定文字数での自動改行などの整形オプションを属性設定から指定できるようになりました。
+- **日付・日時パラメータに箇条書きオプションを追加** ([#709](https://github.com/xmatsuda2053/toybox2/issues/709))
+  - 複数の候補日や作業日時を日付ピッカーと出力形式変換を活かしたまま箇条書きで入力・出力できるようになりました。
 
 #### v0.2.0 (2026-12-08)
 

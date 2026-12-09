@@ -7,9 +7,9 @@
 
 ## 最新バージョン ダウンロード
 
-- **最新バージョン**: `v1.3.2`（公開日: 2026-12-08）
-- **配布ファイル**: [stepnote-v1.3.2.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.3.2/stepnote-v1.3.2.html)
-- **GitHub Release**: [stepnote@v1.3.2](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote%40v1.3.2)
+- **最新バージョン**: `v1.3.3`（公開日: 2026-12-09）
+- **配布ファイル**: [stepnote-v1.3.3.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.3.3/stepnote-v1.3.3.html)
+- **GitHub Release**: [stepnote@v1.3.3](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote%40v1.3.3)
 
 ## インストール・利用手順
 
@@ -21,6 +21,7 @@
 
 | バージョン | 公開日 | ダウンロード | Release ページ |
 | :--- | :--- | :--- | :--- |
+| `v1.3.3` | 2026-12-09 | [stepnote-v1.3.3.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.3.3/stepnote-v1.3.3.html) | [stepnote@v1.3.3](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote%40v1.3.3) |
 | `v1.3.2` | 2026-12-08 | [stepnote-v1.3.2.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.3.2/stepnote-v1.3.2.html) | [stepnote@v1.3.2](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote%40v1.3.2) |
 | `v1.3.1` | 2026-12-06 | [stepnote-v1.3.1.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.3.1/stepnote-v1.3.1.html) | [stepnote@v1.3.1](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote%40v1.3.1) |
 | `v1.3.0` | 2026-12-05 | [stepnote-v1.3.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.3.0/stepnote-v1.3.0.html) | [stepnote@v1.3.0](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote%40v1.3.0) |
@@ -31,6 +32,13 @@
 | `v1.0.0` | 2026-11-27 | [stepnote-v1.0.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.0.0/stepnote-v1.0.0.html) | [stepnote@v1.0.0](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote%40v1.0.0) |
 
 ### 各バージョンの変更内容
+
+#### v1.3.3 (2026-12-09)
+
+### 不具合修正
+
+- **Markdown フォーマッターの不要な自動エスケープを抑制** ([#701](https://github.com/xmatsuda2053/toybox2/issues/701))
+  - Markdown 整形時に独自拡張構文や一般テキストへ意図しないバックスラッシュが挿入されて構文が崩れる問題を解消しました。
 
 #### v1.3.2 (2026-12-08)
 
