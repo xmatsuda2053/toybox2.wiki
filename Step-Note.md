@@ -7,9 +7,9 @@
 
 ## 最新バージョン ダウンロード
 
-- **最新バージョン**: `v1.3.3`（公開日: 2026-12-09）
-- **配布ファイル**: [stepnote-v1.3.3.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.3.3/stepnote-v1.3.3.html)
-- **GitHub Release**: [stepnote@v1.3.3](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote%40v1.3.3)
+- **最新バージョン**: `v1.4.0`（公開日: 2026-12-11）
+- **配布ファイル**: [stepnote-v1.4.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.4.0/stepnote-v1.4.0.html)
+- **GitHub Release**: [stepnote@v1.4.0](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote%40v1.4.0)
 
 ## インストール・利用手順
 
@@ -21,6 +21,7 @@
 
 | バージョン | 公開日 | ダウンロード | Release ページ |
 | :--- | :--- | :--- | :--- |
+| `v1.4.0` | 2026-12-11 | [stepnote-v1.4.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.4.0/stepnote-v1.4.0.html) | [stepnote@v1.4.0](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote%40v1.4.0) |
 | `v1.3.3` | 2026-12-09 | [stepnote-v1.3.3.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.3.3/stepnote-v1.3.3.html) | [stepnote@v1.3.3](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote%40v1.3.3) |
 | `v1.3.2` | 2026-12-08 | [stepnote-v1.3.2.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.3.2/stepnote-v1.3.2.html) | [stepnote@v1.3.2](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote%40v1.3.2) |
 | `v1.3.1` | 2026-12-06 | [stepnote-v1.3.1.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.3.1/stepnote-v1.3.1.html) | [stepnote@v1.3.1](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote%40v1.3.1) |
@@ -32,6 +33,22 @@
 | `v1.0.0` | 2026-11-27 | [stepnote-v1.0.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.0.0/stepnote-v1.0.0.html) | [stepnote@v1.0.0](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote%40v1.0.0) |
 
 ### 各バージョンの変更内容
+
+#### v1.4.0 (2026-12-11)
+
+### 新機能
+
+- **Issue を独立したタスクへ昇格させる機能を追加** ([#712](https://github.com/xmatsuda2053/toybox2/issues/712))
+  - Issue の期限日欄横のボタンから確認ダイアログを経て独立したタスクへ昇格できるようになりました。
+  - 昇格済みの Issue には専用アイコンと「昇格」ラベルが表示され、双方のログおよび本文のジャンプタグから即座に往来できます。
+- **関係者表示のアコーディオン化と順序変更機能を追加** ([#714](https://github.com/xmatsuda2053/toybox2/issues/714))
+  - 複数人の関係者が登録されている場合、1件目を常に表示しつつ2件目以降を件数付きトグルで開閉できるようになり、詳細説明（概要）エリアの表示領域を確保しました。
+  - 関係者の表示順序を上下ボタンで入れ替えられるようになり、主要担当者を先頭へ整理できるようになりました。
+
+### スタイル・アイコン改善
+
+- **ログ画面用アイコン（`book-open-solid-full`）の SVG データを更新** ([#724](https://github.com/xmatsuda2053/toybox2/issues/724))
+  - 共通アイコンパッケージ（`@shared/icons`）のアイコン SVG データを最新化しました。
 
 #### v1.3.3 (2026-12-09)
 

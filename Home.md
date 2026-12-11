@@ -6,8 +6,8 @@
 
 | アプリ名 | 種別 | 最新バージョン | 公開日 | ダウンロード | 詳細・履歴 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **FillCraft** | 単一 HTML アプリ | `v0.3.0` | 2026-12-09 | [fillcraft-v0.3.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/fillcraft%40v0.3.0/fillcraft-v0.3.0.html) | [FillCraft](FillCraft) |
-| **Step-Note** | 単一 HTML アプリ | `v1.3.3` | 2026-12-09 | [stepnote-v1.3.3.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.3.3/stepnote-v1.3.3.html) | [Step-Note](Step-Note) |
+| **FillCraft** | 単一 HTML アプリ | `v1.0.0` | 2026-12-11 | [fillcraft-v1.0.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/fillcraft%40v1.0.0/fillcraft-v1.0.0.html) | [FillCraft](FillCraft) |
+| **Step-Note** | 単一 HTML アプリ | `v1.4.0` | 2026-12-11 | [stepnote-v1.4.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.4.0/stepnote-v1.4.0.html) | [Step-Note](Step-Note) |
 | **Step-Note Migrator** | 単一 HTML アプリ | `v1.0.1` | 2026-11-27 | [stepnote-migrator-v1.0.1.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote-migrator%40v1.0.1/stepnote-migrator-v1.0.1.html) | [Step-Note Migrator](Step-Note-Migrator) |
 | **HubAddress** | ブラウザ拡張機能 (ZIP) | `v1.3.1` | 2026-12-08 | [hubaddress-extension-v1.3.1.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.3.1/hubaddress-extension-v1.3.1.zip) | [HubAddress](HubAddress) |
 | **HubOffice** | ブラウザ拡張機能 (ZIP) | `v1.2.0` | 2026-12-08 | [huboffice-extension-v1.2.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-huboffice%40v1.2.0/huboffice-extension-v1.2.0.zip) | [HubOffice](HubOffice) |
@@ -24,4 +24,4 @@
 
 ---
 
-_最終自動同期: 2026-12-10 00:10_
+_最終自動同期: 2026-12-11 18:01_
