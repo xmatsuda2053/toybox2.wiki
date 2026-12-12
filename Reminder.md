@@ -9,13 +9,12 @@ Side Panel 完結・OS デスクトップ通知・スヌーズを備えたオフ
 
 - **最新バージョン**: `v1.0.0`（公開日: 2026-12-12）
 - **配布ファイル**: [reminder-extension-v1.0.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-reminder%40v1.0.0/reminder-extension-v1.0.0.zip)
-- **閉域環境向け 自己復元 HTML**: [reminder-extension-v1.0.0-installer.html](https://github.com/xmatsuda2053/toybox2/releases/download/ext-reminder%40v1.0.0/reminder-extension-v1.0.0-installer.html)
 - **GitHub Release**: [ext-reminder@v1.0.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-reminder%40v1.0.0)
 
 ## インストール・利用手順
 
 1. 下記のダウンロードリンクから `reminder-extension-v<version>.zip` をダウンロードし、任意のフォルダへ展開します（展開直下に `manifest.json` が配置されます）。
-2. 外部接続が制限された閉域環境へ持ち込む場合は、`reminder-extension-v<version>-installer.html` のテキストをコピーしてローカルに `.html` として保存し、ブラウザで開いてダウンロードボタンから ZIP を保存・展開できます。
+2. 外部接続が制限された閉域環境へ持ち込む場合は、専用インストーラ拡張機能（[Extension Installer](Extension-Installer)）を導入したうえで、`reminder-extension-v<version>-package.json`（ファイルまたはテキスト貼り付け）を読み込ませて任意フォルダへ直接生成します。
 3. Chrome（`chrome://extensions`）または Edge（`edge://extensions`）を開き、「デベロッパー モード（開発者モード）」を有効にします。
 4. 「パッケージ化されていない拡張機能を読み込む（展開して読み込み）」をクリックし、展開したフォルダを選択します。
 5. 既存バージョンからの更新時は、新しい展開フォルダで上書きしたうえで拡張機能一覧の更新ボタン（再読み込み）を押してください。
@@ -24,7 +23,7 @@ Side Panel 完結・OS デスクトップ通知・スヌーズを備えたオフ
 
 | バージョン | 公開日 | ダウンロード | Release ページ |
 | :--- | :--- | :--- | :--- |
-| `v1.0.0` | 2026-12-12 | [reminder-extension-v1.0.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-reminder%40v1.0.0/reminder-extension-v1.0.0.zip)<br>[reminder-extension-v1.0.0-installer.html](https://github.com/xmatsuda2053/toybox2/releases/download/ext-reminder%40v1.0.0/reminder-extension-v1.0.0-installer.html) | [ext-reminder@v1.0.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-reminder%40v1.0.0) |
+| `v1.0.0` | 2026-12-12 | [reminder-extension-v1.0.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-reminder%40v1.0.0/reminder-extension-v1.0.0.zip) | [ext-reminder@v1.0.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-reminder%40v1.0.0) |
 | `v0.2.1` | 2026-12-08 | [reminder-extension-v0.2.1.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-reminder%40v0.2.1/reminder-extension-v0.2.1.zip) | [ext-reminder@v0.2.1](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-reminder%40v0.2.1) |
 | `v0.2.0` | 2026-12-05 | [reminder-extension-v0.2.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-reminder%40v0.2.0/reminder-extension-v0.2.0.zip) | [ext-reminder@v0.2.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-reminder%40v0.2.0) |
 | `v0.1.0` | 2026-12-03 | [reminder-extension-v0.1.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-reminder%40v0.1.0/reminder-extension-v0.1.0.zip) | [ext-reminder@v0.1.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-reminder%40v0.1.0) |

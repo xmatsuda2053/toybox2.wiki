@@ -9,13 +9,12 @@
 
 - **最新バージョン**: `v1.3.2`（公開日: 2026-12-12）
 - **配布ファイル**: [hubaddress-extension-v1.3.2.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.3.2/hubaddress-extension-v1.3.2.zip)
-- **閉域環境向け 自己復元 HTML**: [hubaddress-extension-v1.3.2-installer.html](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.3.2/hubaddress-extension-v1.3.2-installer.html)
 - **GitHub Release**: [ext-hubaddress@v1.3.2](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-hubaddress%40v1.3.2)
 
 ## インストール・利用手順
 
 1. 下記のダウンロードリンクから `hubaddress-extension-v<version>.zip` をダウンロードし、任意のフォルダへ展開します（展開直下に `manifest.json` が配置されます）。
-2. 外部接続が制限された閉域環境へ持ち込む場合は、`hubaddress-extension-v<version>-installer.html` のテキストをコピーしてローカルに `.html` として保存し、ブラウザで開いてダウンロードボタンから ZIP を保存・展開できます。
+2. 外部接続が制限された閉域環境へ持ち込む場合は、専用インストーラ拡張機能（[Extension Installer](Extension-Installer)）を導入したうえで、`hubaddress-extension-v<version>-package.json`（ファイルまたはテキスト貼り付け）を読み込ませて任意フォルダへ直接生成します。
 3. Chrome（`chrome://extensions`）または Edge（`edge://extensions`）を開き、「デベロッパー モード（開発者モード）」を有効にします。
 4. 「パッケージ化されていない拡張機能を読み込む（展開して読み込み）」をクリックし、展開したフォルダを選択します。
 5. 既存バージョンからの更新時は、新しい展開フォルダで上書きしたうえで拡張機能一覧の更新ボタン（再読み込み）を押してください。
@@ -24,7 +23,7 @@
 
 | バージョン | 公開日 | ダウンロード | Release ページ |
 | :--- | :--- | :--- | :--- |
-| `v1.3.2` | 2026-12-12 | [hubaddress-extension-v1.3.2.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.3.2/hubaddress-extension-v1.3.2.zip)<br>[hubaddress-extension-v1.3.2-installer.html](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.3.2/hubaddress-extension-v1.3.2-installer.html) | [ext-hubaddress@v1.3.2](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-hubaddress%40v1.3.2) |
+| `v1.3.2` | 2026-12-12 | [hubaddress-extension-v1.3.2.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.3.2/hubaddress-extension-v1.3.2.zip) | [ext-hubaddress@v1.3.2](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-hubaddress%40v1.3.2) |
 | `v1.3.1` | 2026-12-08 | [hubaddress-extension-v1.3.1.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.3.1/hubaddress-extension-v1.3.1.zip) | [ext-hubaddress@v1.3.1](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-hubaddress%40v1.3.1) |
 | `v1.3.0` | 2026-12-05 | [hubaddress-extension-v1.3.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.3.0/hubaddress-extension-v1.3.0.zip) | [ext-hubaddress@v1.3.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-hubaddress%40v1.3.0) |
 | `v1.2.0` | 2026-11-30 | [hubaddress-extension-v1.2.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.2.0/hubaddress-extension-v1.2.0.zip) | [ext-hubaddress@v1.2.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-hubaddress%40v1.2.0) |
