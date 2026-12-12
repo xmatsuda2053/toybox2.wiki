@@ -7,26 +7,44 @@ Side Panel 完結・OS デスクトップ通知・スヌーズを備えたオフ
 
 ## 最新バージョン ダウンロード
 
-- **最新バージョン**: `v0.2.1`（公開日: 2026-12-08）
-- **配布ファイル**: [reminder-extension-v0.2.1.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-reminder%40v0.2.1/reminder-extension-v0.2.1.zip)
-- **GitHub Release**: [ext-reminder@v0.2.1](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-reminder%40v0.2.1)
+- **最新バージョン**: `v1.0.0`（公開日: 2026-12-12）
+- **配布ファイル**: [reminder-extension-v1.0.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-reminder%40v1.0.0/reminder-extension-v1.0.0.zip)
+- **閉域環境向け 自己復元 HTML**: [reminder-extension-v1.0.0-installer.html](https://github.com/xmatsuda2053/toybox2/releases/download/ext-reminder%40v1.0.0/reminder-extension-v1.0.0-installer.html)
+- **GitHub Release**: [ext-reminder@v1.0.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-reminder%40v1.0.0)
 
 ## インストール・利用手順
 
 1. 下記のダウンロードリンクから `reminder-extension-v<version>.zip` をダウンロードし、任意のフォルダへ展開します（展開直下に `manifest.json` が配置されます）。
-2. Chrome（`chrome://extensions`）または Edge（`edge://extensions`）を開き、「デベロッパー モード（開発者モード）」を有効にします。
-3. 「パッケージ化されていない拡張機能を読み込む（展開して読み込み）」をクリックし、展開したフォルダを選択します。
-4. 既存バージョンからの更新時は、新しい展開フォルダで上書きしたうえで拡張機能一覧の更新ボタン（再読み込み）を押してください。
+2. 外部接続が制限された閉域環境へ持ち込む場合は、`reminder-extension-v<version>-installer.html` のテキストをコピーしてローカルに `.html` として保存し、ブラウザで開いてダウンロードボタンから ZIP を保存・展開できます。
+3. Chrome（`chrome://extensions`）または Edge（`edge://extensions`）を開き、「デベロッパー モード（開発者モード）」を有効にします。
+4. 「パッケージ化されていない拡張機能を読み込む（展開して読み込み）」をクリックし、展開したフォルダを選択します。
+5. 既存バージョンからの更新時は、新しい展開フォルダで上書きしたうえで拡張機能一覧の更新ボタン（再読み込み）を押してください。
 
 ## リリース履歴
 
 | バージョン | 公開日 | ダウンロード | Release ページ |
 | :--- | :--- | :--- | :--- |
+| `v1.0.0` | 2026-12-12 | [reminder-extension-v1.0.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-reminder%40v1.0.0/reminder-extension-v1.0.0.zip)<br>[reminder-extension-v1.0.0-installer.html](https://github.com/xmatsuda2053/toybox2/releases/download/ext-reminder%40v1.0.0/reminder-extension-v1.0.0-installer.html) | [ext-reminder@v1.0.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-reminder%40v1.0.0) |
 | `v0.2.1` | 2026-12-08 | [reminder-extension-v0.2.1.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-reminder%40v0.2.1/reminder-extension-v0.2.1.zip) | [ext-reminder@v0.2.1](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-reminder%40v0.2.1) |
 | `v0.2.0` | 2026-12-05 | [reminder-extension-v0.2.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-reminder%40v0.2.0/reminder-extension-v0.2.0.zip) | [ext-reminder@v0.2.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-reminder%40v0.2.0) |
 | `v0.1.0` | 2026-12-03 | [reminder-extension-v0.1.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-reminder%40v0.1.0/reminder-extension-v0.1.0.zip) | [ext-reminder@v0.1.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-reminder%40v0.1.0) |
 
 ### 各バージョンの変更内容
+
+#### v1.0.0 (2026-12-12)
+
+### 新機能・UI 刷新
+
+- **独自タブ 3 ペインカンバン UI とカードドラッグ＆ドロップ移動を実装** ([#732](https://github.com/xmatsuda2053/toybox2/issues/732))
+  - Side Panel からブラウザの独自タブ（`board.html`）表示へ移行し、「予定」「通知済」「ゴミ箱」の 3 ペインを横並びで俯瞰できるカンバン UI へ刷新しました（既開タブがある場合は `tabs` 権限を追加せず前面フォーカス）。
+  - ステータス間のドラッグ＆ドロップ移動に対応し、通知済・ゴミ箱から「予定」へ戻す際は過去時刻による即時再通知を防ぐため編集ダイアログで日時再設定を促す安全設計としました。
+- **管理画面ヘッダのブランド表現を更新** ([#734](https://github.com/xmatsuda2053/toybox2/issues/734), [#736](https://github.com/xmatsuda2053/toybox2/issues/736))
+  - 管理画面ヘッダタイトル左側に拡張機能のアプリアイコンを配置し、ヘッダタイトル表記を「Re:Minder」へ変更しました。
+
+### 配布・リリース改善
+
+- **閉域環境向け 自己復元単一 HTML の配布に対応** ([#730](https://github.com/xmatsuda2053/toybox2/issues/730))
+  - 拡張機能 ZIP を Base64 内蔵し、ブラウザ上でワンクリック復元できる `reminder-extension-v1.0.0-installer.html` の同梱・Release 配布に対応しました。
 
 #### v0.2.1 (2026-12-08)
 

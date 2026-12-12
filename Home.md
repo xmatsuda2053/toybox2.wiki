@@ -9,9 +9,9 @@
 | **FillCraft** | 単一 HTML アプリ | `v1.0.0` | 2026-12-11 | [fillcraft-v1.0.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/fillcraft%40v1.0.0/fillcraft-v1.0.0.html) | [FillCraft](FillCraft) |
 | **Step-Note** | 単一 HTML アプリ | `v1.4.0` | 2026-12-11 | [stepnote-v1.4.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.4.0/stepnote-v1.4.0.html) | [Step-Note](Step-Note) |
 | **Step-Note Migrator** | 単一 HTML アプリ | `v1.0.1` | 2026-11-27 | [stepnote-migrator-v1.0.1.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote-migrator%40v1.0.1/stepnote-migrator-v1.0.1.html) | [Step-Note Migrator](Step-Note-Migrator) |
-| **HubAddress** | ブラウザ拡張機能 (ZIP) | `v1.3.1` | 2026-12-08 | [hubaddress-extension-v1.3.1.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.3.1/hubaddress-extension-v1.3.1.zip) | [HubAddress](HubAddress) |
-| **HubOffice** | ブラウザ拡張機能 (ZIP) | `v1.2.0` | 2026-12-08 | [huboffice-extension-v1.2.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-huboffice%40v1.2.0/huboffice-extension-v1.2.0.zip) | [HubOffice](HubOffice) |
-| **Reminder** | ブラウザ拡張機能 (ZIP) | `v0.2.1` | 2026-12-08 | [reminder-extension-v0.2.1.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-reminder%40v0.2.1/reminder-extension-v0.2.1.zip) | [Reminder](Reminder) |
+| **HubAddress** | ブラウザ拡張機能 (ZIP) | `v1.3.2` | 2026-12-12 | [hubaddress-extension-v1.3.2.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.3.2/hubaddress-extension-v1.3.2.zip)<br>[hubaddress-extension-v1.3.2-installer.html](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.3.2/hubaddress-extension-v1.3.2-installer.html) | [HubAddress](HubAddress) |
+| **HubOffice** | ブラウザ拡張機能 (ZIP) | `v1.3.0` | 2026-12-12 | [huboffice-extension-v1.3.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-huboffice%40v1.3.0/huboffice-extension-v1.3.0.zip)<br>[huboffice-extension-v1.3.0-installer.html](https://github.com/xmatsuda2053/toybox2/releases/download/ext-huboffice%40v1.3.0/huboffice-extension-v1.3.0-installer.html) | [HubOffice](HubOffice) |
+| **Reminder** | ブラウザ拡張機能 (ZIP) | `v1.0.0` | 2026-12-12 | [reminder-extension-v1.0.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-reminder%40v1.0.0/reminder-extension-v1.0.0.zip)<br>[reminder-extension-v1.0.0-installer.html](https://github.com/xmatsuda2053/toybox2/releases/download/ext-reminder%40v1.0.0/reminder-extension-v1.0.0-installer.html) | [Reminder](Reminder) |
 
 ## 各アプリの概要
 
@@ -24,4 +24,4 @@
 
 ---
 
-_最終自動同期: 2026-12-11 18:01_
+_最終自動同期: 2026-12-12 22:13_

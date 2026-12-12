@@ -7,21 +7,24 @@
 
 ## 最新バージョン ダウンロード
 
-- **最新バージョン**: `v1.2.0`（公開日: 2026-12-08）
-- **配布ファイル**: [huboffice-extension-v1.2.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-huboffice%40v1.2.0/huboffice-extension-v1.2.0.zip)
-- **GitHub Release**: [ext-huboffice@v1.2.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-huboffice%40v1.2.0)
+- **最新バージョン**: `v1.3.0`（公開日: 2026-12-12）
+- **配布ファイル**: [huboffice-extension-v1.3.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-huboffice%40v1.3.0/huboffice-extension-v1.3.0.zip)
+- **閉域環境向け 自己復元 HTML**: [huboffice-extension-v1.3.0-installer.html](https://github.com/xmatsuda2053/toybox2/releases/download/ext-huboffice%40v1.3.0/huboffice-extension-v1.3.0-installer.html)
+- **GitHub Release**: [ext-huboffice@v1.3.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-huboffice%40v1.3.0)
 
 ## インストール・利用手順
 
 1. 下記のダウンロードリンクから `huboffice-extension-v<version>.zip` をダウンロードし、任意のフォルダへ展開します（展開直下に `manifest.json` が配置されます）。
-2. Chrome（`chrome://extensions`）または Edge（`edge://extensions`）を開き、「デベロッパー モード（開発者モード）」を有効にします。
-3. 「パッケージ化されていない拡張機能を読み込む（展開して読み込み）」をクリックし、展開したフォルダを選択します。
-4. 既存バージョンからの更新時は、新しい展開フォルダで上書きしたうえで拡張機能一覧の更新ボタン（再読み込み）を押してください。
+2. 外部接続が制限された閉域環境へ持ち込む場合は、`huboffice-extension-v<version>-installer.html` のテキストをコピーしてローカルに `.html` として保存し、ブラウザで開いてダウンロードボタンから ZIP を保存・展開できます。
+3. Chrome（`chrome://extensions`）または Edge（`edge://extensions`）を開き、「デベロッパー モード（開発者モード）」を有効にします。
+4. 「パッケージ化されていない拡張機能を読み込む（展開して読み込み）」をクリックし、展開したフォルダを選択します。
+5. 既存バージョンからの更新時は、新しい展開フォルダで上書きしたうえで拡張機能一覧の更新ボタン（再読み込み）を押してください。
 
 ## リリース履歴
 
 | バージョン | 公開日 | ダウンロード | Release ページ |
 | :--- | :--- | :--- | :--- |
+| `v1.3.0` | 2026-12-12 | [huboffice-extension-v1.3.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-huboffice%40v1.3.0/huboffice-extension-v1.3.0.zip)<br>[huboffice-extension-v1.3.0-installer.html](https://github.com/xmatsuda2053/toybox2/releases/download/ext-huboffice%40v1.3.0/huboffice-extension-v1.3.0-installer.html) | [ext-huboffice@v1.3.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-huboffice%40v1.3.0) |
 | `v1.2.0` | 2026-12-08 | [huboffice-extension-v1.2.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-huboffice%40v1.2.0/huboffice-extension-v1.2.0.zip) | [ext-huboffice@v1.2.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-huboffice%40v1.2.0) |
 | `v1.1.0` | 2026-12-06 | [huboffice-extension-v1.1.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-huboffice%40v1.1.0/huboffice-extension-v1.1.0.zip) | [ext-huboffice@v1.1.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-huboffice%40v1.1.0) |
 | `v1.0.3` | 2026-12-06 | [huboffice-extension-v1.0.3.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-huboffice%40v1.0.3/huboffice-extension-v1.0.3.zip) | [ext-huboffice@v1.0.3](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-huboffice%40v1.0.3) |
@@ -31,6 +34,30 @@
 | `v0.1.0` | 2026-11-27 | [huboffice-extension-v0.1.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-huboffice%40v0.1.0/huboffice-extension-v0.1.0.zip) | [ext-huboffice@v0.1.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-huboffice%40v0.1.0) |
 
 ### 各バージョンの変更内容
+
+#### v1.3.0 (2026-12-12)
+
+### 新機能・UI 刷新
+
+- **サイドパネルから独自タブ表示へ移行し、大画面レイアウトに対応** ([#738](https://github.com/xmatsuda2053/toybox2/issues/738))
+  - ツールバーアイコンからブラウザの独自タブで開く起動形態へ移行し、既存タブがある場合は重複起動せず前面へフォーカスする単一タブ制御を導入しました。
+  - ホーム画面のカードグリッド表示・中央検索フィルタ・設定パネルの Drawer 化および `@container` クエリによるレスポンシブ並列レイアウトにより、大画面・狭幅のいずれでも快適に操作できるようにしました。
+- **全 5 ツールの大画面レイアウト刷新と機能拡張** ([#740](https://github.com/xmatsuda2053/toybox2/issues/740))
+  - **西暦・和暦変換**: 上下段構成へ刷新し、「西暦」「和暦」の 2 グループカードで 0 埋めなしスラッシュ・8桁/6桁数値・漢字 1 文字略記などの実務フォーマットを比較・コピーできるようにしました。
+  - **QRコード生成**: 左右均衡レイアウトと 3 列出力へ見直し、未入力時はスケルトン枠で寸法を維持してレイアウトシフトを防止しました。
+  - **QRコード読取**: 解析対象画像のプレビュー枠（読込前はスケルトン表示）を追加し、ログテーブルを日時・読取元・文字コードを含む 6 列表示へ拡充しました。
+  - **Excel表・Markdown変換**: 大画面 2 ペイン構成と TSV 入力時の自動列幅整形を導入し、カード化されたプレビュー表から直接ヘッダ・セル編集や行列の追加・削除を行って TSV / Markdown 双方へ即時同期できるようにしました。
+  - **テキスト編集**: 変換処理コントロールを上部の横長バーへ集約し、方向インジケーターバッジ付きの 2 ペイン構成へ刷新しました。
+
+### UI 改善・不具合修正
+
+- **ヘッダ縦位置の視覚的ズレ解消とボタンサイズ統一** ([#742](https://github.com/xmatsuda2053/toybox2/issues/742))
+  - タイトル文字列の上下リーディング余白をトリミングしてアプリアイコンや戻るボタンとの視覚的中心を揃え、ヘッダ内ボタンのサイズを 32×32px に統一しました。
+
+### 配布・リリース改善
+
+- **閉域環境向け 自己復元単一 HTML の配布に対応** ([#730](https://github.com/xmatsuda2053/toybox2/issues/730))
+  - 拡張機能 ZIP を Base64 内蔵し、ブラウザ上でワンクリック復元できる `huboffice-extension-v1.3.0-installer.html` の同梱・Release 配布に対応しました。
 
 #### v1.2.0 (2026-12-08)
 
