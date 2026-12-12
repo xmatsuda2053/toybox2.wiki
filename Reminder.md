@@ -7,9 +7,10 @@ Side Panel 完結・OS デスクトップ通知・スヌーズを備えたオフ
 
 ## 最新バージョン ダウンロード
 
-- **最新バージョン**: `v1.0.0`（公開日: 2026-12-12）
-- **配布ファイル**: [reminder-extension-v1.0.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-reminder%40v1.0.0/reminder-extension-v1.0.0.zip)
-- **GitHub Release**: [ext-reminder@v1.0.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-reminder%40v1.0.0)
+- **最新バージョン**: `v1.0.1`（公開日: 2026-12-12）
+- **配布ファイル**: [reminder-extension-v1.0.1.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-reminder%40v1.0.1/reminder-extension-v1.0.1.zip)
+- **閉域環境向け 配布用 JSON パッケージ**: [reminder-extension-v1.0.1-package.json](https://github.com/xmatsuda2053/toybox2/releases/download/ext-reminder%40v1.0.1/reminder-extension-v1.0.1-package.json)
+- **GitHub Release**: [ext-reminder@v1.0.1](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-reminder%40v1.0.1)
 
 ## インストール・利用手順
 
@@ -23,12 +24,21 @@ Side Panel 完結・OS デスクトップ通知・スヌーズを備えたオフ
 
 | バージョン | 公開日 | ダウンロード | Release ページ |
 | :--- | :--- | :--- | :--- |
+| `v1.0.1` | 2026-12-12 | [reminder-extension-v1.0.1.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-reminder%40v1.0.1/reminder-extension-v1.0.1.zip)<br>[reminder-extension-v1.0.1-package.json](https://github.com/xmatsuda2053/toybox2/releases/download/ext-reminder%40v1.0.1/reminder-extension-v1.0.1-package.json) | [ext-reminder@v1.0.1](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-reminder%40v1.0.1) |
 | `v1.0.0` | 2026-12-12 | [reminder-extension-v1.0.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-reminder%40v1.0.0/reminder-extension-v1.0.0.zip) | [ext-reminder@v1.0.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-reminder%40v1.0.0) |
 | `v0.2.1` | 2026-12-08 | [reminder-extension-v0.2.1.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-reminder%40v0.2.1/reminder-extension-v0.2.1.zip) | [ext-reminder@v0.2.1](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-reminder%40v0.2.1) |
 | `v0.2.0` | 2026-12-05 | [reminder-extension-v0.2.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-reminder%40v0.2.0/reminder-extension-v0.2.0.zip) | [ext-reminder@v0.2.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-reminder%40v0.2.0) |
 | `v0.1.0` | 2026-12-03 | [reminder-extension-v0.1.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-reminder%40v0.1.0/reminder-extension-v0.1.0.zip) | [ext-reminder@v0.1.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-reminder%40v0.1.0) |
 
 ### 各バージョンの変更内容
+
+#### v1.0.1 (2026-12-12)
+
+### 配布・リリース改善
+
+- **閉域環境向け配布方式を「配布用 JSON パッケージ＋専用インストーラ拡張機能」へ刷新** ([#745](https://github.com/xmatsuda2053/toybox2/issues/745))
+  - 従来の自己復元単一 HTML 経由の ZIP 展開時に Mark of the Web 起因の Windows セキュリティ警告でブロックされる問題を解消するため、ビルド成果物一式を格納した `*-package.json` 配布へ切り替えました。
+  - 専用の Extension Installer 拡張機能から直接フォルダ構成ごと展開・更新できます。
 
 #### v1.0.0 (2026-12-12)
 
