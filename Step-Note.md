@@ -7,9 +7,9 @@
 
 ## 最新バージョン ダウンロード
 
-- **最新バージョン**: `v1.4.0`（公開日: 2026-12-11）
-- **配布ファイル**: [stepnote-v1.4.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.4.0/stepnote-v1.4.0.html)
-- **GitHub Release**: [stepnote@v1.4.0](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote%40v1.4.0)
+- **最新バージョン**: `v1.4.1`（公開日: 2026-12-13）
+- **配布ファイル**: [stepnote-v1.4.1.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.4.1/stepnote-v1.4.1.html)
+- **GitHub Release**: [stepnote@v1.4.1](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote%40v1.4.1)
 
 ## インストール・利用手順
 
@@ -21,6 +21,7 @@
 
 | バージョン | 公開日 | ダウンロード | Release ページ |
 | :--- | :--- | :--- | :--- |
+| `v1.4.1` | 2026-12-13 | [stepnote-v1.4.1.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.4.1/stepnote-v1.4.1.html) | [stepnote@v1.4.1](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote%40v1.4.1) |
 | `v1.4.0` | 2026-12-11 | [stepnote-v1.4.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.4.0/stepnote-v1.4.0.html) | [stepnote@v1.4.0](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote%40v1.4.0) |
 | `v1.3.3` | 2026-12-09 | [stepnote-v1.3.3.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.3.3/stepnote-v1.3.3.html) | [stepnote@v1.3.3](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote%40v1.3.3) |
 | `v1.3.2` | 2026-12-08 | [stepnote-v1.3.2.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.3.2/stepnote-v1.3.2.html) | [stepnote@v1.3.2](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote%40v1.3.2) |
@@ -33,6 +34,11 @@
 | `v1.0.0` | 2026-11-27 | [stepnote-v1.0.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/stepnote%40v1.0.0/stepnote-v1.0.0.html) | [stepnote@v1.0.0](https://github.com/xmatsuda2053/toybox2/releases/tag/stepnote%40v1.0.0) |
 
 ### 各バージョンの変更内容
+
+#### v1.4.1 (2026-12-13)
+
+### 改善
+- 日時入力（`datepicker-input`）のデジタル時刻欄から直接手入力できるように改善しました (#754)
 
 #### v1.4.0 (2026-12-11)
 

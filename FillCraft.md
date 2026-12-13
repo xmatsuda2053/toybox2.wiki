@@ -7,9 +7,9 @@
 
 ## 最新バージョン ダウンロード
 
-- **最新バージョン**: `v1.0.0`（公開日: 2026-12-11）
-- **配布ファイル**: [fillcraft-v1.0.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/fillcraft%40v1.0.0/fillcraft-v1.0.0.html)
-- **GitHub Release**: [fillcraft@v1.0.0](https://github.com/xmatsuda2053/toybox2/releases/tag/fillcraft%40v1.0.0)
+- **最新バージョン**: `v1.0.1`（公開日: 2026-12-13）
+- **配布ファイル**: [fillcraft-v1.0.1.html](https://github.com/xmatsuda2053/toybox2/releases/download/fillcraft%40v1.0.1/fillcraft-v1.0.1.html)
+- **GitHub Release**: [fillcraft@v1.0.1](https://github.com/xmatsuda2053/toybox2/releases/tag/fillcraft%40v1.0.1)
 
 ## インストール・利用手順
 
@@ -21,12 +21,18 @@
 
 | バージョン | 公開日 | ダウンロード | Release ページ |
 | :--- | :--- | :--- | :--- |
+| `v1.0.1` | 2026-12-13 | [fillcraft-v1.0.1.html](https://github.com/xmatsuda2053/toybox2/releases/download/fillcraft%40v1.0.1/fillcraft-v1.0.1.html) | [fillcraft@v1.0.1](https://github.com/xmatsuda2053/toybox2/releases/tag/fillcraft%40v1.0.1) |
 | `v1.0.0` | 2026-12-11 | [fillcraft-v1.0.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/fillcraft%40v1.0.0/fillcraft-v1.0.0.html) | [fillcraft@v1.0.0](https://github.com/xmatsuda2053/toybox2/releases/tag/fillcraft%40v1.0.0) |
 | `v0.3.0` | 2026-12-09 | [fillcraft-v0.3.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/fillcraft%40v0.3.0/fillcraft-v0.3.0.html) | [fillcraft@v0.3.0](https://github.com/xmatsuda2053/toybox2/releases/tag/fillcraft%40v0.3.0) |
 | `v0.2.0` | 2026-12-08 | [fillcraft-v0.2.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/fillcraft%40v0.2.0/fillcraft-v0.2.0.html) | [fillcraft@v0.2.0](https://github.com/xmatsuda2053/toybox2/releases/tag/fillcraft%40v0.2.0) |
 | `v0.1.0` | 2026-12-06 | [fillcraft-v0.1.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/fillcraft%40v0.1.0/fillcraft-v0.1.0.html) | [fillcraft@v0.1.0](https://github.com/xmatsuda2053/toybox2/releases/tag/fillcraft%40v0.1.0) |
 
 ### 各バージョンの変更内容
+
+#### v1.0.1 (2026-12-13)
+
+### 改善
+- 日時入力（`datepicker-input`）のデジタル時刻欄から直接手入力できるように改善しました (#754)
 
 #### v1.0.0 (2026-12-11)
 

@@ -7,10 +7,10 @@
 
 ## 最新バージョン ダウンロード
 
-- **最新バージョン**: `v1.3.3`（公開日: 2026-12-12）
-- **配布ファイル**: [hubaddress-extension-v1.3.3.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.3.3/hubaddress-extension-v1.3.3.zip)
-- **閉域環境向け 配布用 JSON パッケージ**: [hubaddress-extension-v1.3.3-package.json](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.3.3/hubaddress-extension-v1.3.3-package.json)
-- **GitHub Release**: [ext-hubaddress@v1.3.3](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-hubaddress%40v1.3.3)
+- **最新バージョン**: `v1.4.0`（公開日: 2026-12-13）
+- **配布ファイル**: [hubaddress-extension-v1.4.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.4.0/hubaddress-extension-v1.4.0.zip)
+- **閉域環境向け 配布用 JSON パッケージ**: [hubaddress-extension-v1.4.0-package.json](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.4.0/hubaddress-extension-v1.4.0-package.json)
+- **GitHub Release**: [ext-hubaddress@v1.4.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-hubaddress%40v1.4.0)
 
 ## インストール・利用手順
 
@@ -24,6 +24,7 @@
 
 | バージョン | 公開日 | ダウンロード | Release ページ |
 | :--- | :--- | :--- | :--- |
+| `v1.4.0` | 2026-12-13 | [hubaddress-extension-v1.4.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.4.0/hubaddress-extension-v1.4.0.zip)<br>[hubaddress-extension-v1.4.0-package.json](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.4.0/hubaddress-extension-v1.4.0-package.json) | [ext-hubaddress@v1.4.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-hubaddress%40v1.4.0) |
 | `v1.3.3` | 2026-12-12 | [hubaddress-extension-v1.3.3.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.3.3/hubaddress-extension-v1.3.3.zip)<br>[hubaddress-extension-v1.3.3-package.json](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.3.3/hubaddress-extension-v1.3.3-package.json) | [ext-hubaddress@v1.3.3](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-hubaddress%40v1.3.3) |
 | `v1.3.2` | 2026-12-12 | [hubaddress-extension-v1.3.2.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.3.2/hubaddress-extension-v1.3.2.zip) | [ext-hubaddress@v1.3.2](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-hubaddress%40v1.3.2) |
 | `v1.3.1` | 2026-12-08 | [hubaddress-extension-v1.3.1.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.3.1/hubaddress-extension-v1.3.1.zip) | [ext-hubaddress@v1.3.1](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-hubaddress%40v1.3.1) |
@@ -34,6 +35,16 @@
 | `v1.0.0` | 2026-11-27 | [hubaddress-extension-v1.0.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.0.0/hubaddress-extension-v1.0.0.zip) | [ext-hubaddress@v1.0.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-hubaddress%40v1.0.0) |
 
 ### 各バージョンの変更内容
+
+#### v1.4.0 (2026-12-13)
+
+### 新機能
+- 外部業者や取引先等の連絡先（会社名・担当者名・所属・役職・電話番号・FAX番号・メールアドレス）を管理する「その他」分類を追加しました (#760)
+- 「その他」データの専用 CSV（BOM付 UTF-8）および後方互換性のある一括 JSON の入出力に対応しました (#760)
+
+### 改善
+- タブ増加に伴う描画領域の確保のため、上部タブ上のデータ件数表示を廃止し、400px 以下の狭幅ではアイコン＋ツールチップ表示へ切り替える設計としました (#760)
+- 680px 以上の幅で3列並列表示とし、その他カードではメールアドレスの常時表示および所属と役職の上下中央揃えを調整しました (#760)
 
 #### v1.3.3 (2026-12-12)
 
