@@ -12,7 +12,7 @@
 | **Extension Installer** | ブラウザ拡張機能 (ZIP) | `v1.0.0` | 2026-12-12 | [extension-installer-v1.0.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-installer%40v1.0.0/extension-installer-v1.0.0.zip)<br>[extension-installer-v1.0.0-bootstrap.txt](https://github.com/xmatsuda2053/toybox2/releases/download/ext-installer%40v1.0.0/extension-installer-v1.0.0-bootstrap.txt) | [Extension Installer](Extension-Installer) |
 | **HubAddress** | ブラウザ拡張機能 (ZIP) | `v1.4.0` | 2026-12-13 | [hubaddress-extension-v1.4.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.4.0/hubaddress-extension-v1.4.0.zip)<br>[hubaddress-extension-v1.4.0-package.json](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.4.0/hubaddress-extension-v1.4.0-package.json) | [HubAddress](HubAddress) |
 | **HubOffice** | ブラウザ拡張機能 (ZIP) | `v1.4.0` | 2026-12-13 | [huboffice-extension-v1.4.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-huboffice%40v1.4.0/huboffice-extension-v1.4.0.zip)<br>[huboffice-extension-v1.4.0-package.json](https://github.com/xmatsuda2053/toybox2/releases/download/ext-huboffice%40v1.4.0/huboffice-extension-v1.4.0-package.json) | [HubOffice](HubOffice) |
-| **Reminder** | ブラウザ拡張機能 (ZIP) | `v1.1.0` | 2026-12-13 | [reminder-extension-v1.1.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-reminder%40v1.1.0/reminder-extension-v1.1.0.zip)<br>[reminder-extension-v1.1.0-package.json](https://github.com/xmatsuda2053/toybox2/releases/download/ext-reminder%40v1.1.0/reminder-extension-v1.1.0-package.json) | [Reminder](Reminder) |
+| **Reminder** | ブラウザ拡張機能 (ZIP) | `v1.2.0` | 2026-12-14 | [reminder-extension-v1.2.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-reminder%40v1.2.0/reminder-extension-v1.2.0.zip)<br>[reminder-extension-v1.2.0-package.json](https://github.com/xmatsuda2053/toybox2/releases/download/ext-reminder%40v1.2.0/reminder-extension-v1.2.0-package.json) | [Reminder](Reminder) |
 
 ## 各アプリの概要
 
@@ -26,4 +26,4 @@
 
 ---
 
-_最終自動同期: 2026-12-13 20:23_
+_最終自動同期: 2026-12-14 23:40_
