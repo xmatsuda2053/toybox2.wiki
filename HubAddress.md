@@ -7,10 +7,10 @@
 
 ## 最新バージョン ダウンロード
 
-- **最新バージョン**: `v1.4.0`（公開日: 2026-12-13）
-- **配布ファイル**: [hubaddress-extension-v1.4.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.4.0/hubaddress-extension-v1.4.0.zip)
-- **閉域環境向け 配布用 JSON パッケージ**: [hubaddress-extension-v1.4.0-package.json](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.4.0/hubaddress-extension-v1.4.0-package.json)
-- **GitHub Release**: [ext-hubaddress@v1.4.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-hubaddress%40v1.4.0)
+- **最新バージョン**: `v1.5.0`（公開日: 2026-12-15）
+- **配布ファイル**: [hubaddress-extension-v1.5.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.5.0/hubaddress-extension-v1.5.0.zip)
+- **閉域環境向け 配布用 JSON パッケージ**: [hubaddress-extension-v1.5.0-package.json](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.5.0/hubaddress-extension-v1.5.0-package.json)
+- **GitHub Release**: [ext-hubaddress@v1.5.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-hubaddress%40v1.5.0)
 
 ## インストール・利用手順
 
@@ -24,6 +24,7 @@
 
 | バージョン | 公開日 | ダウンロード | Release ページ |
 | :--- | :--- | :--- | :--- |
+| `v1.5.0` | 2026-12-15 | [hubaddress-extension-v1.5.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.5.0/hubaddress-extension-v1.5.0.zip)<br>[hubaddress-extension-v1.5.0-package.json](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.5.0/hubaddress-extension-v1.5.0-package.json) | [ext-hubaddress@v1.5.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-hubaddress%40v1.5.0) |
 | `v1.4.0` | 2026-12-13 | [hubaddress-extension-v1.4.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.4.0/hubaddress-extension-v1.4.0.zip)<br>[hubaddress-extension-v1.4.0-package.json](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.4.0/hubaddress-extension-v1.4.0-package.json) | [ext-hubaddress@v1.4.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-hubaddress%40v1.4.0) |
 | `v1.3.3` | 2026-12-12 | [hubaddress-extension-v1.3.3.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.3.3/hubaddress-extension-v1.3.3.zip)<br>[hubaddress-extension-v1.3.3-package.json](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.3.3/hubaddress-extension-v1.3.3-package.json) | [ext-hubaddress@v1.3.3](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-hubaddress%40v1.3.3) |
 | `v1.3.2` | 2026-12-12 | [hubaddress-extension-v1.3.2.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.3.2/hubaddress-extension-v1.3.2.zip) | [ext-hubaddress@v1.3.2](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-hubaddress%40v1.3.2) |
@@ -35,6 +36,14 @@
 | `v1.0.0` | 2026-11-27 | [hubaddress-extension-v1.0.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-hubaddress%40v1.0.0/hubaddress-extension-v1.0.0.zip) | [ext-hubaddress@v1.0.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-hubaddress%40v1.0.0) |
 
 ### 各バージョンの変更内容
+
+#### v1.5.0 (2026-12-15)
+
+### 機能改善
+
+- **「その他」カードの担当者名優先表示と必須入力化** ([#781](https://github.com/xmatsuda2053/toybox2/issues/781))
+  - 「その他」タブのカード表示において、見出しを「担当者名」、サブ表示を「会社名」の順に入れ替え、個人（担当者）を主軸に連絡先を識別・コピーしやすくしました。
+  - 新規追加・編集フォームでは担当者名を必須入力としました（既存 CSV / JSON インポートの後方互換性は維持しています）。
 
 #### v1.4.0 (2026-12-13)
 

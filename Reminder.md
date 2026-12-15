@@ -7,10 +7,10 @@ Side Panel 完結・OS デスクトップ通知・スヌーズを備えたオフ
 
 ## 最新バージョン ダウンロード
 
-- **最新バージョン**: `v1.2.0`（公開日: 2026-12-14）
-- **配布ファイル**: [reminder-extension-v1.2.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-reminder%40v1.2.0/reminder-extension-v1.2.0.zip)
-- **閉域環境向け 配布用 JSON パッケージ**: [reminder-extension-v1.2.0-package.json](https://github.com/xmatsuda2053/toybox2/releases/download/ext-reminder%40v1.2.0/reminder-extension-v1.2.0-package.json)
-- **GitHub Release**: [ext-reminder@v1.2.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-reminder%40v1.2.0)
+- **最新バージョン**: `v1.3.0`（公開日: 2026-12-15）
+- **配布ファイル**: [reminder-extension-v1.3.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-reminder%40v1.3.0/reminder-extension-v1.3.0.zip)
+- **閉域環境向け 配布用 JSON パッケージ**: [reminder-extension-v1.3.0-package.json](https://github.com/xmatsuda2053/toybox2/releases/download/ext-reminder%40v1.3.0/reminder-extension-v1.3.0-package.json)
+- **GitHub Release**: [ext-reminder@v1.3.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-reminder%40v1.3.0)
 
 ## インストール・利用手順
 
@@ -24,6 +24,7 @@ Side Panel 完結・OS デスクトップ通知・スヌーズを備えたオフ
 
 | バージョン | 公開日 | ダウンロード | Release ページ |
 | :--- | :--- | :--- | :--- |
+| `v1.3.0` | 2026-12-15 | [reminder-extension-v1.3.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-reminder%40v1.3.0/reminder-extension-v1.3.0.zip)<br>[reminder-extension-v1.3.0-package.json](https://github.com/xmatsuda2053/toybox2/releases/download/ext-reminder%40v1.3.0/reminder-extension-v1.3.0-package.json) | [ext-reminder@v1.3.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-reminder%40v1.3.0) |
 | `v1.2.0` | 2026-12-14 | [reminder-extension-v1.2.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-reminder%40v1.2.0/reminder-extension-v1.2.0.zip)<br>[reminder-extension-v1.2.0-package.json](https://github.com/xmatsuda2053/toybox2/releases/download/ext-reminder%40v1.2.0/reminder-extension-v1.2.0-package.json) | [ext-reminder@v1.2.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-reminder%40v1.2.0) |
 | `v1.1.0` | 2026-12-13 | [reminder-extension-v1.1.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-reminder%40v1.1.0/reminder-extension-v1.1.0.zip)<br>[reminder-extension-v1.1.0-package.json](https://github.com/xmatsuda2053/toybox2/releases/download/ext-reminder%40v1.1.0/reminder-extension-v1.1.0-package.json) | [ext-reminder@v1.1.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-reminder%40v1.1.0) |
 | `v1.0.1` | 2026-12-12 | [reminder-extension-v1.0.1.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-reminder%40v1.0.1/reminder-extension-v1.0.1.zip)<br>[reminder-extension-v1.0.1-package.json](https://github.com/xmatsuda2053/toybox2/releases/download/ext-reminder%40v1.0.1/reminder-extension-v1.0.1-package.json) | [ext-reminder@v1.0.1](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-reminder%40v1.0.1) |
@@ -33,6 +34,17 @@ Side Panel 完結・OS デスクトップ通知・スヌーズを備えたオフ
 | `v0.1.0` | 2026-12-03 | [reminder-extension-v0.1.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-reminder%40v0.1.0/reminder-extension-v0.1.0.zip) | [ext-reminder@v0.1.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-reminder%40v0.1.0) |
 
 ### 各バージョンの変更内容
+
+#### v1.3.0 (2026-12-15)
+
+### UI・デザイン改善
+
+- **編集・登録ダイアログの幅と説明欄の初期行数を拡大** ([#779](https://github.com/xmatsuda2053/toybox2/issues/779))
+  - 独自タブ表示に合わせて編集・登録ダイアログの横幅（`640px`）と説明欄の初期行数（6 行）を拡大し、長文メモの入力・確認をしやすくしました。
+- **通知画面のヘッダー上下とカード操作行の余白を調整** ([#777](https://github.com/xmatsuda2053/toybox2/issues/777))
+  - 通知ポップアップのヘッダー上下余白を管理画面と揃え、カード内区切り線直下の操作ボタン行にもゆとりある余白を確保しました。
+- **完了アイコンの `calendar-check` 化とサイズ統一** ([#775](https://github.com/xmatsuda2053/toybox2/issues/775))
+  - 完了状態および完了操作のアイコンを `calendar-check` に統一して確認・確定操作との混同を防ぎ、他の操作アイコンと描画サイズを揃えました。
 
 #### v1.2.0 (2026-12-14)
 
