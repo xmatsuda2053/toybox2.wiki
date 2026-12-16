@@ -7,9 +7,9 @@
 
 ## 最新バージョン ダウンロード
 
-- **最新バージョン**: `v1.1.0`（公開日: 2026-12-15）
-- **配布ファイル**: [fillcraft-v1.1.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/fillcraft%40v1.1.0/fillcraft-v1.1.0.html)
-- **GitHub Release**: [fillcraft@v1.1.0](https://github.com/xmatsuda2053/toybox2/releases/tag/fillcraft%40v1.1.0)
+- **最新バージョン**: `v1.2.0`（公開日: 2026-12-16）
+- **配布ファイル**: [fillcraft-v1.2.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/fillcraft%40v1.2.0/fillcraft-v1.2.0.html)
+- **GitHub Release**: [fillcraft@v1.2.0](https://github.com/xmatsuda2053/toybox2/releases/tag/fillcraft%40v1.2.0)
 
 ## インストール・利用手順
 
@@ -21,6 +21,7 @@
 
 | バージョン | 公開日 | ダウンロード | Release ページ |
 | :--- | :--- | :--- | :--- |
+| `v1.2.0` | 2026-12-16 | [fillcraft-v1.2.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/fillcraft%40v1.2.0/fillcraft-v1.2.0.html) | [fillcraft@v1.2.0](https://github.com/xmatsuda2053/toybox2/releases/tag/fillcraft%40v1.2.0) |
 | `v1.1.0` | 2026-12-15 | [fillcraft-v1.1.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/fillcraft%40v1.1.0/fillcraft-v1.1.0.html) | [fillcraft@v1.1.0](https://github.com/xmatsuda2053/toybox2/releases/tag/fillcraft%40v1.1.0) |
 | `v1.0.1` | 2026-12-13 | [fillcraft-v1.0.1.html](https://github.com/xmatsuda2053/toybox2/releases/download/fillcraft%40v1.0.1/fillcraft-v1.0.1.html) | [fillcraft@v1.0.1](https://github.com/xmatsuda2053/toybox2/releases/tag/fillcraft%40v1.0.1) |
 | `v1.0.0` | 2026-12-11 | [fillcraft-v1.0.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/fillcraft%40v1.0.0/fillcraft-v1.0.0.html) | [fillcraft@v1.0.0](https://github.com/xmatsuda2053/toybox2/releases/tag/fillcraft%40v1.0.0) |
@@ -29,6 +30,16 @@
 | `v0.1.0` | 2026-12-06 | [fillcraft-v0.1.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/fillcraft%40v0.1.0/fillcraft-v0.1.0.html) | [fillcraft@v0.1.0](https://github.com/xmatsuda2053/toybox2/releases/tag/fillcraft%40v0.1.0) |
 
 ### 各バージョンの変更内容
+
+#### v1.2.0 (2026-12-16)
+
+### 新機能・改善
+
+- **パラメータ属性に「年度」を追加** ([#800](https://github.com/xmatsuda2053/toybox2/issues/800))
+  - 4/1〜3/31 基準の現在年度を初期選択値とし、前後 5 年から選択できる「年度」属性を追加しました（クリア可）。
+  - 西暦・和暦・和暦略称や全角変換の設定切替時も選択値を保持したまま即座に出力書式を切り替えられます。
+- **パラメータ入力・設定の項目名表示から `{{}}` 括弧を除去** ([#798](https://github.com/xmatsuda2053/toybox2/issues/798))
+  - パラメータ入力画面および属性設定画面のカードヘッダー表示をパラメータ名のみに整理し、差し込み構文表記との役割を明確化して視認性を向上しました。
 
 #### v1.1.0 (2026-12-15)
 

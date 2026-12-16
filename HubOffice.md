@@ -7,10 +7,10 @@
 
 ## 最新バージョン ダウンロード
 
-- **最新バージョン**: `v1.4.0`（公開日: 2026-12-13）
-- **配布ファイル**: [huboffice-extension-v1.4.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-huboffice%40v1.4.0/huboffice-extension-v1.4.0.zip)
-- **閉域環境向け 配布用 JSON パッケージ**: [huboffice-extension-v1.4.0-package.json](https://github.com/xmatsuda2053/toybox2/releases/download/ext-huboffice%40v1.4.0/huboffice-extension-v1.4.0-package.json)
-- **GitHub Release**: [ext-huboffice@v1.4.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-huboffice%40v1.4.0)
+- **最新バージョン**: `v1.4.1`（公開日: 2026-12-16）
+- **配布ファイル**: [huboffice-extension-v1.4.1.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-huboffice%40v1.4.1/huboffice-extension-v1.4.1.zip)
+- **閉域環境向け 配布用 JSON パッケージ**: [huboffice-extension-v1.4.1-package.json](https://github.com/xmatsuda2053/toybox2/releases/download/ext-huboffice%40v1.4.1/huboffice-extension-v1.4.1-package.json)
+- **GitHub Release**: [ext-huboffice@v1.4.1](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-huboffice%40v1.4.1)
 
 ## インストール・利用手順
 
@@ -24,6 +24,7 @@
 
 | バージョン | 公開日 | ダウンロード | Release ページ |
 | :--- | :--- | :--- | :--- |
+| `v1.4.1` | 2026-12-16 | [huboffice-extension-v1.4.1.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-huboffice%40v1.4.1/huboffice-extension-v1.4.1.zip)<br>[huboffice-extension-v1.4.1-package.json](https://github.com/xmatsuda2053/toybox2/releases/download/ext-huboffice%40v1.4.1/huboffice-extension-v1.4.1-package.json) | [ext-huboffice@v1.4.1](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-huboffice%40v1.4.1) |
 | `v1.4.0` | 2026-12-13 | [huboffice-extension-v1.4.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-huboffice%40v1.4.0/huboffice-extension-v1.4.0.zip)<br>[huboffice-extension-v1.4.0-package.json](https://github.com/xmatsuda2053/toybox2/releases/download/ext-huboffice%40v1.4.0/huboffice-extension-v1.4.0-package.json) | [ext-huboffice@v1.4.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-huboffice%40v1.4.0) |
 | `v1.3.1` | 2026-12-12 | [huboffice-extension-v1.3.1.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-huboffice%40v1.3.1/huboffice-extension-v1.3.1.zip)<br>[huboffice-extension-v1.3.1-package.json](https://github.com/xmatsuda2053/toybox2/releases/download/ext-huboffice%40v1.3.1/huboffice-extension-v1.3.1-package.json) | [ext-huboffice@v1.3.1](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-huboffice%40v1.3.1) |
 | `v1.3.0` | 2026-12-12 | [huboffice-extension-v1.3.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-huboffice%40v1.3.0/huboffice-extension-v1.3.0.zip) | [ext-huboffice@v1.3.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-huboffice%40v1.3.0) |
@@ -36,6 +37,14 @@
 | `v0.1.0` | 2026-11-27 | [huboffice-extension-v0.1.0.zip](https://github.com/xmatsuda2053/toybox2/releases/download/ext-huboffice%40v0.1.0/huboffice-extension-v0.1.0.zip) | [ext-huboffice@v0.1.0](https://github.com/xmatsuda2053/toybox2/releases/tag/ext-huboffice%40v0.1.0) |
 
 ### 各バージョンの変更内容
+
+#### v1.4.1 (2026-12-16)
+
+### UI 改善・不具合修正
+
+- **ヘッダー設定ボタンサイズの統一と QR コード枠の下部影を除去** ([#790](https://github.com/xmatsuda2053/toybox2/issues/790))
+  - ヘッダー操作ボタンのサイズを他の拡張機能と揃え、検索入力欄との高さバランスを統一しました。
+  - ライトモード時に QR コード／バーコードのプレビュー枠下辺に細い線のように見えていた影を除去し、両テーマで自然な外観に改善しました。
 
 #### v1.4.0 (2026-12-13)
 
