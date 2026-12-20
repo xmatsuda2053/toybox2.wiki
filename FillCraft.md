@@ -7,9 +7,9 @@
 
 ## 最新バージョン ダウンロード
 
-- **最新バージョン**: `v1.2.0`（公開日: 2026-12-16）
-- **配布ファイル**: [fillcraft-v1.2.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/fillcraft%40v1.2.0/fillcraft-v1.2.0.html)
-- **GitHub Release**: [fillcraft@v1.2.0](https://github.com/xmatsuda2053/toybox2/releases/tag/fillcraft%40v1.2.0)
+- **最新バージョン**: `v1.3.0`（公開日: 2026-12-20）
+- **配布ファイル**: [fillcraft-v1.3.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/fillcraft%40v1.3.0/fillcraft-v1.3.0.html)
+- **GitHub Release**: [fillcraft@v1.3.0](https://github.com/xmatsuda2053/toybox2/releases/tag/fillcraft%40v1.3.0)
 
 ## インストール・利用手順
 
@@ -21,6 +21,7 @@
 
 | バージョン | 公開日 | ダウンロード | Release ページ |
 | :--- | :--- | :--- | :--- |
+| `v1.3.0` | 2026-12-20 | [fillcraft-v1.3.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/fillcraft%40v1.3.0/fillcraft-v1.3.0.html) | [fillcraft@v1.3.0](https://github.com/xmatsuda2053/toybox2/releases/tag/fillcraft%40v1.3.0) |
 | `v1.2.0` | 2026-12-16 | [fillcraft-v1.2.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/fillcraft%40v1.2.0/fillcraft-v1.2.0.html) | [fillcraft@v1.2.0](https://github.com/xmatsuda2053/toybox2/releases/tag/fillcraft%40v1.2.0) |
 | `v1.1.0` | 2026-12-15 | [fillcraft-v1.1.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/fillcraft%40v1.1.0/fillcraft-v1.1.0.html) | [fillcraft@v1.1.0](https://github.com/xmatsuda2053/toybox2/releases/tag/fillcraft%40v1.1.0) |
 | `v1.0.1` | 2026-12-13 | [fillcraft-v1.0.1.html](https://github.com/xmatsuda2053/toybox2/releases/download/fillcraft%40v1.0.1/fillcraft-v1.0.1.html) | [fillcraft@v1.0.1](https://github.com/xmatsuda2053/toybox2/releases/tag/fillcraft%40v1.0.1) |
@@ -30,6 +31,15 @@
 | `v0.1.0` | 2026-12-06 | [fillcraft-v0.1.0.html](https://github.com/xmatsuda2053/toybox2/releases/download/fillcraft%40v0.1.0/fillcraft-v0.1.0.html) | [fillcraft@v0.1.0](https://github.com/xmatsuda2053/toybox2/releases/tag/fillcraft%40v0.1.0) |
 
 ### 各バージョンの変更内容
+
+#### v1.3.0 (2026-12-20)
+
+### 新機能・改善
+
+- **日付・日時パラメータの曜日出力オプションを追加** ([#804](https://github.com/xmatsuda2053/toybox2/issues/804))
+  - 西暦・和暦の日付および日時出力に「曜日を含める」オプションを追加し、曜日あり／なしのどちらの定型文フォーマットにも柔軟に対応できるようになりました。
+  - 既存テンプレートやエクスポートデータとの互換性を維持するため、未指定・従来データは「曜日あり」として扱います。
+  - 「西暦8桁」や「タイムスタンプ」など曜日を含まない形式を選択している場合は自動的に無効化され、パラメータ属性ガイドでも出力仕様を確認できます。
 
 #### v1.2.0 (2026-12-16)
 
